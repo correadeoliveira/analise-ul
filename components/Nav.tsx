@@ -11,6 +11,7 @@ const TABS = [
   { href: "/painel", label: "Painel" },
   { href: "/alocacao", label: "Alocação" },
   { href: "/membros", label: "Membros" },
+  { href: "/administrativo", label: "Administrativo" },
 ];
 
 function isActive(pathname: string, href: string): boolean {

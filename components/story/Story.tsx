@@ -163,7 +163,10 @@ function Recommendations() {
         ))}
       </ol>
       <div className="recs-cta">
-        <Link href="/alocacao" className="cta">
+        <Link href="/administrativo" className="cta">
+          Ver como organizar a UL
+        </Link>
+        <Link href="/alocacao" className="cta ghost">
           Ver quem vai para cada função
         </Link>
         <Link href="/membros" className="cta ghost">

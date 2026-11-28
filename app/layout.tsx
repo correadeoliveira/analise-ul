@@ -7,6 +7,7 @@ import "./site.css";
 import "./story.css";
 import "./allocation.css";
 import "./members.css";
+import "./admin.css";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -23,7 +24,7 @@ const newsreader = Newsreader({
 export const metadata: Metadata = {
   title: "formulario-ul · União e Libertação",
   description:
-    "História, painel, alocação por função e perfil de cada membro a partir do Formularium da União e Libertação.",
+    "História, painel, alocação por função, perfil de cada membro e opções de organograma a partir do Formularium da União e Libertação.",
   robots: { index: false, follow: false, nocache: true },
 };
 
