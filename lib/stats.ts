@@ -18,6 +18,22 @@ export function countBy(
     .sort((a, b) => b.n - a.n || a.label.localeCompare(b.label, "pt-BR"));
 }
 
+export function countMulti(
+  people: Person[],
+  pick: (p: Person) => string[],
+  order?: string[],
+): CountRow[] {
+  const map = new Map<string, number>();
+  for (const p of people) {
+    for (const key of pick(p)) map.set(key, (map.get(key) ?? 0) + 1);
+  }
+  const keys = order ?? [...map.keys()];
+  return keys
+    .map((key) => ({ key, label: key, n: map.get(key) ?? 0 }))
+    .filter((row) => row.n > 0)
+    .sort((a, b) => b.n - a.n || a.label.localeCompare(b.label, "pt-BR"));
+}
+
 export function countFronts(people: Person[]): CountRow[] {
   const map = new Map<string, number>();
   for (const p of people) {

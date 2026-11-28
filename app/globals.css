@@ -95,6 +95,14 @@ a {
   min-width: 220px;
 }
 
+.brand-mark {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: block;
+  flex-shrink: 0;
+}
+
 .brand-name {
   font-family: var(--serif);
   font-size: 20px;

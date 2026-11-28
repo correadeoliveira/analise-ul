@@ -1,0 +1,247 @@
+{
+  "note": "Codificação qualitativa das respostas abertas. Cada resposta recebe de 1 a 3 temas de uma lista fechada por pergunta. Respostas negativas (\"não\", \"por enquanto não\") ficam sem tema. Revisável pela coordenação.",
+  "fields": [
+    {
+      "id": "expectativas",
+      "label": "O que espera da UL",
+      "question": "Quais são suas principais expectativas em relação à UL neste momento?",
+      "themes": [
+        { "id": "crescimento", "label": "Crescimento do apostolado" },
+        { "id": "institucional", "label": "Organização e consolidação" },
+        { "id": "conteudo", "label": "Presença digital e conteúdo" },
+        { "id": "missao", "label": "Horizonte de missão" },
+        { "id": "contribuir", "label": "Poder contribuir com constância" },
+        { "id": "espiritual", "label": "Vida espiritual" },
+        { "id": "formacao", "label": "Formação intelectual" },
+        { "id": "fraternidade", "label": "Fraternidade e atividades em grupo" },
+        { "id": "sem-expectativa", "label": "Sem expectativa formada", "neutral": true }
+      ]
+    },
+    {
+      "id": "favorecer",
+      "label": "O que a UL pode melhorar",
+      "question": "Como a UL poderia favorecer melhor sua participação no apostolado?",
+      "themes": [
+        { "id": "tarefas", "label": "Tarefas claras e direcionamento" },
+        { "id": "formacao", "label": "Formação interna e materiais" },
+        { "id": "comunicacao", "label": "Comunicação mais direcionada" },
+        { "id": "proximidade", "label": "Proximidade da coordenação" },
+        { "id": "unidade", "label": "Unidade e carisma comum" },
+        { "id": "planejamento", "label": "Planejamento com antecedência" },
+        { "id": "vida-espiritual", "label": "Retiros e oração" },
+        { "id": "autonomia", "label": "Autonomia para quem já atua" },
+        { "id": "apoio-conteudo", "label": "Apoio à produção de conteúdo" },
+        { "id": "caridade", "label": "Mais ação de caridade" },
+        { "id": "espaco-eventos", "label": "Espaço físico e eventos" },
+        { "id": "satisfeito", "label": "Já está bom como está", "neutral": true },
+        { "id": "sem-opiniao", "label": "Sem opinião formada", "neutral": true }
+      ]
+    },
+    {
+      "id": "crescer",
+      "label": "Onde quer crescer",
+      "question": "Em quais aspectos de sua caminhada você sente que mais deseja crescer neste momento?",
+      "themes": [
+        { "id": "espiritual", "label": "Vida espiritual e oração" },
+        { "id": "apostolado", "label": "Apostolado e evangelização" },
+        { "id": "formacao", "label": "Formação intelectual" },
+        { "id": "pessoal", "label": "Desenvolvimento pessoal e profissional" },
+        { "id": "virtudes", "label": "Virtudes e disciplina" }
+      ]
+    },
+    {
+      "id": "dmFortalecer",
+      "label": "Como fortalecer o donativo",
+      "question": "Na sua opinião, o que poderia fortalecer o compromisso dos membros com o Donativo Mensal?",
+      "themes": [
+        { "id": "acoes-visiveis", "label": "Projetos e ações visíveis" },
+        { "id": "transparencia", "label": "Transparência e prestação de contas" },
+        { "id": "consciencia", "label": "Clareza sobre a missão e o custo" },
+        { "id": "lembrete", "label": "Lembretes regulares" },
+        { "id": "compromisso", "label": "Compromisso com o ideal" },
+        { "id": "pertencimento", "label": "Sensação de participação" },
+        { "id": "sem-proposta", "label": "Sem proposta concreta", "neutral": true }
+      ]
+    },
+    {
+      "id": "conteudoSemanal",
+      "label": "Como produzir conteúdo toda semana",
+      "question": "Como o senhor faria para os grupos da UL produzirem conteúdos nas redes sociais semanalmente?",
+      "themes": [
+        { "id": "pauta", "label": "Pauta e linha editorial" },
+        { "id": "equipes", "label": "Equipes com responsáveis" },
+        { "id": "oferece", "label": "Se oferece para produzir" },
+        { "id": "capacitacao", "label": "Capacitar os membros" },
+        { "id": "formatos", "label": "Novos formatos" },
+        { "id": "encontros", "label": "Encontros de produção" },
+        { "id": "execucao", "label": "Falta execução" },
+        { "id": "sem-ideia", "label": "Não sabe dizer", "neutral": true }
+      ]
+    },
+    {
+      "id": "recursoNaoUsado",
+      "label": "Recurso ainda não usado",
+      "question": "Há algum conhecimento, formação, habilidade ou recurso que o senhor possua e que ainda não tenha encontrado ocasião de empregar no apostolado?",
+      "themes": [
+        { "id": "tecnologia", "label": "Dados, IA e programação" },
+        { "id": "linguas", "label": "Línguas" },
+        { "id": "ensino", "label": "Dar aulas" },
+        { "id": "experiencia", "label": "Experiência de formação no grupo" },
+        { "id": "xadrez", "label": "Xadrez" },
+        { "id": "nao-especificado", "label": "Disse que sim, sem detalhar", "neutral": true }
+      ]
+    }
+  ],
+  "coding": {
+    "matheus": {
+      "expectativas": ["formacao", "fraternidade", "crescimento"],
+      "favorecer": ["sem-opiniao"],
+      "crescer": ["formacao"],
+      "dmFortalecer": ["transparencia", "pertencimento"],
+      "conteudoSemanal": ["pauta"]
+    },
+    "renan-ghelfi": {
+      "favorecer": ["comunicacao"],
+      "crescer": ["pessoal"]
+    },
+    "jhonata-volpato": {
+      "crescer": ["espiritual", "formacao", "pessoal"],
+      "dmFortalecer": ["transparencia", "consciencia"],
+      "conteudoSemanal": ["equipes"]
+    },
+    "etore-cagno": {
+      "crescer": ["virtudes", "pessoal"]
+    },
+    "paulo-marcelo-de-oliveira-garcia": {
+      "expectativas": ["crescimento", "conteudo"],
+      "favorecer": ["formacao", "tarefas"],
+      "crescer": ["espiritual", "virtudes"],
+      "dmFortalecer": ["consciencia", "acoes-visiveis"],
+      "conteudoSemanal": ["encontros"],
+      "recursoNaoUsado": ["ensino"]
+    },
+    "victor-alberti-de-carvalho": {
+      "expectativas": ["crescimento"],
+      "favorecer": ["proximidade"],
+      "crescer": ["formacao", "espiritual"],
+      "conteudoSemanal": ["capacitacao"]
+    },
+    "richard-silva": {
+      "expectativas": ["conteudo", "espiritual"],
+      "favorecer": ["vida-espiritual"],
+      "crescer": ["espiritual"],
+      "conteudoSemanal": ["oferece"]
+    },
+    "caio-colosso": {
+      "expectativas": ["crescimento"],
+      "favorecer": ["proximidade"],
+      "crescer": ["apostolado"],
+      "dmFortalecer": ["acoes-visiveis"],
+      "conteudoSemanal": ["pauta"],
+      "recursoNaoUsado": ["tecnologia"]
+    },
+    "joao-leonardo-fainberg": {
+      "expectativas": ["crescimento", "institucional", "contribuir"],
+      "favorecer": ["comunicacao"],
+      "crescer": ["espiritual"],
+      "dmFortalecer": ["lembrete"],
+      "conteudoSemanal": ["formatos"]
+    },
+    "claudio-antonio-arantes-pompeu": {
+      "expectativas": ["missao"],
+      "favorecer": ["unidade"],
+      "crescer": ["apostolado"],
+      "dmFortalecer": ["acoes-visiveis"],
+      "conteudoSemanal": ["oferece"]
+    },
+    "gabriel-costa": {
+      "expectativas": ["contribuir"],
+      "favorecer": ["planejamento"],
+      "crescer": ["espiritual", "apostolado"],
+      "dmFortalecer": ["lembrete"],
+      "conteudoSemanal": ["equipes", "formatos"],
+      "recursoNaoUsado": ["tecnologia", "xadrez"]
+    },
+    "guilherme-santos": {
+      "expectativas": ["institucional"],
+      "favorecer": ["unidade", "formacao"],
+      "crescer": ["apostolado"],
+      "dmFortalecer": ["transparencia", "acoes-visiveis"],
+      "conteudoSemanal": ["pauta", "equipes"],
+      "recursoNaoUsado": ["experiencia"]
+    },
+    "vitor-tavares-chaves": {
+      "expectativas": ["contribuir"],
+      "favorecer": ["tarefas", "planejamento"],
+      "crescer": ["virtudes", "apostolado", "pessoal"],
+      "conteudoSemanal": ["oferece"],
+      "recursoNaoUsado": ["linguas", "tecnologia"]
+    },
+    "alvaro-henrique": {
+      "expectativas": ["sem-expectativa"],
+      "favorecer": ["sem-opiniao"],
+      "crescer": ["formacao"],
+      "dmFortalecer": ["lembrete"],
+      "conteudoSemanal": ["pauta"]
+    },
+    "leonardo-zilli": {
+      "expectativas": ["missao"],
+      "favorecer": ["vida-espiritual"],
+      "crescer": ["formacao", "espiritual"],
+      "dmFortalecer": ["compromisso"],
+      "conteudoSemanal": ["pauta"]
+    },
+    "renato-campelo": {
+      "expectativas": ["crescimento", "institucional"],
+      "favorecer": ["sem-opiniao"],
+      "crescer": ["espiritual"],
+      "dmFortalecer": ["sem-proposta"],
+      "conteudoSemanal": ["oferece"],
+      "recursoNaoUsado": ["nao-especificado"]
+    },
+    "igor-oliveira-gomes": {
+      "expectativas": ["crescimento"],
+      "favorecer": ["tarefas"],
+      "crescer": ["espiritual"]
+    },
+    "guilherme-martins-pereira": {
+      "expectativas": ["espiritual"],
+      "favorecer": ["satisfeito"],
+      "crescer": ["virtudes"],
+      "dmFortalecer": ["sem-proposta"],
+      "conteudoSemanal": ["sem-ideia"]
+    },
+    "arthur-cerqueira": {
+      "expectativas": ["institucional"],
+      "favorecer": ["autonomia"],
+      "crescer": ["espiritual", "apostolado"],
+      "dmFortalecer": ["consciencia"],
+      "conteudoSemanal": ["execucao"],
+      "recursoNaoUsado": ["nao-especificado"]
+    },
+    "sthefany-rosa-de-novais": {
+      "expectativas": ["missao"],
+      "favorecer": ["apoio-conteudo"],
+      "crescer": ["pessoal", "formacao", "espiritual"]
+    },
+    "luiz-felipe-de-melo-rainato": {
+      "expectativas": ["crescimento"],
+      "favorecer": ["formacao", "caridade"],
+      "crescer": ["espiritual", "pessoal"],
+      "dmFortalecer": ["sem-proposta"],
+      "conteudoSemanal": ["equipes"]
+    },
+    "guilherme-de-almeida-oraggio": {
+      "expectativas": ["sem-expectativa"],
+      "favorecer": ["satisfeito"],
+      "crescer": ["espiritual", "virtudes", "apostolado"],
+      "conteudoSemanal": ["capacitacao", "pauta"],
+      "recursoNaoUsado": ["nao-especificado"]
+    },
+    "marco-antonio-romagnoli": {
+      "expectativas": ["conteudo"],
+      "favorecer": ["espaco-eventos"],
+      "crescer": ["pessoal", "apostolado"]
+    }
+  }
+}

@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { Newsreader, Outfit } from "next/font/google";
+import { Nav } from "@/components/Nav";
 import "./globals.css";
+import "./site.css";
+import "./story.css";
+import "./allocation.css";
+import "./members.css";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -18,7 +23,7 @@ const newsreader = Newsreader({
 export const metadata: Metadata = {
   title: "formulario-ul · União e Libertação",
   description:
-    "Registro das respostas do Formularium para a coordenação da União e Libertação.",
+    "História, painel, alocação por função e perfil de cada membro a partir do Formularium da União e Libertação.",
   robots: { index: false, follow: false, nocache: true },
 };
 
@@ -29,7 +34,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="pt-BR" className={`${outfit.variable} ${newsreader.variable}`}>
-      <body>{children}</body>
+      <body>
+        <Nav />
+        {children}
+      </body>
     </html>
   );
 }

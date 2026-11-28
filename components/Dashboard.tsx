@@ -4,9 +4,11 @@ import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo } from "react";
 import { ActivityMatrix } from "@/components/ActivityMatrix";
 import { BarList } from "@/components/BarList";
+import { ChoicePanel } from "@/components/ChoicePanel";
+import { NeedsCross } from "@/components/NeedsCross";
+import { ThemePanel } from "@/components/ThemePanel";
 import { FilterBar } from "@/components/FilterBar";
 import { Heatmap } from "@/components/Heatmap";
-import { Mark } from "@/components/Mark";
 import { PeopleList } from "@/components/PeopleList";
 import { PersonSheet } from "@/components/PersonSheet";
 import { TierGrid } from "@/components/TierGrid";
@@ -18,8 +20,10 @@ import {
   searchFromFilters,
   toggleFilter,
 } from "@/lib/filters";
-import { formatPeriod, shortLabel } from "@/lib/labels";
+import { shortLabel } from "@/lib/labels";
+import { segmentCounts } from "@/lib/segments";
 import { countBy, countFronts } from "@/lib/stats";
+import { themeNote } from "@/lib/themes";
 import type { TierId } from "@/lib/tiers";
 import type { Filters } from "@/lib/types";
 
@@ -66,17 +70,13 @@ export function Dashboard() {
       <a className="skip" href="#registro">
         Ir ao registro
       </a>
-      <header className="top">
-        <div className="brand">
-          <Mark />
-          <div>
-            <div className="brand-name">formulario-ul</div>
-            <div className="brand-sub">
-              União e Libertação · {formatPeriod(meta.periodStart, meta.periodEnd)}{" "}
-              · {meta.n} respostas
-            </div>
-          </div>
-        </div>
+      <header className="page-head">
+        <p className="eyebrow">Painel</p>
+        <h1>Tudo o que os membros responderam, com recorte cruzado</h1>
+        <p>
+          Cada clique num gráfico recorta todos os outros. O recorte fica no
+          endereço da página, então dá para compartilhar.
+        </p>
       </header>
 
       <FilterBar
@@ -84,6 +84,40 @@ export function Dashboard() {
         onChange={patch}
         onClear={() => write({ ...EMPTY_FILTERS, pessoa: filters.pessoa })}
       />
+
+      <div className="pair">
+        <section className="panel" aria-labelledby="perfil-title">
+          <div className="panel-head">
+            <div>
+              <h2 id="perfil-title">Perfis de engajamento</h2>
+              <p>
+                Situação nas frentes, pedido de retomada e donativo. Clique para
+                recortar.
+              </p>
+            </div>
+          </div>
+          <BarList
+            rows={segmentCounts(visible).map((s) => ({
+              key: s.id,
+              label: s.label,
+              n: s.n,
+            }))}
+            max={Math.max(1, visible.length)}
+            selected={filters.perfil}
+            onSelect={(key) => write(toggleFilter(filters, "perfil", key))}
+            gapKeys={["discernimento"]}
+          />
+        </section>
+        <ChoicePanel
+          id="apoio"
+          title="Onde pedem apoio da UL"
+          caption="Pode marcar mais de um. Clique para recortar."
+          field="apoio"
+          people={visible}
+          filters={filters}
+          onSelect={(key) => write(toggleFilter(filters, "pedido", key))}
+        />
+      </div>
 
       <div className="main" id="registro">
         <section className="panel" aria-labelledby="heat-title">
@@ -119,6 +153,93 @@ export function Dashboard() {
           />
         </section>
       </div>
+
+      <h2 className="section-title">Vozes: o que esperam e o que a UL pode melhorar</h2>
+      <div className="pair">
+        <ThemePanel
+          field="expectativas"
+          people={visible}
+          selected={filters.tema}
+          onSelect={(key) => write(toggleFilter(filters, "tema", key))}
+        />
+        <ThemePanel
+          field="favorecer"
+          people={visible}
+          selected={filters.tema}
+          onSelect={(key) => write(toggleFilter(filters, "tema", key))}
+        />
+      </div>
+
+      <section className="panel" aria-labelledby="cross-title">
+        <div className="panel-head">
+          <div>
+            <h2 id="cross-title">Necessidades por perfil</h2>
+            <p>
+              Parcela de cada perfil que marcou cada pedido de apoio. Cores mais
+              fortes indicam pedidos mais concentrados. Clique num perfil para
+              recortar.
+            </p>
+          </div>
+        </div>
+        <NeedsCross
+          people={visible}
+          perfil={filters.perfil}
+          onPerfil={(id) => write(toggleFilter(filters, "perfil", id))}
+        />
+      </section>
+
+      <div className="trio">
+        <ChoicePanel
+          id="motivacoes"
+          title="O que os motiva"
+          caption="Pode marcar mais de um."
+          field="motivacoes"
+          people={visible}
+          filters={filters}
+          onSelect={(key) => write(toggleFilter(filters, "pedido", key))}
+        />
+        <ChoicePanel
+          id="acompanhamento"
+          title="Como querem ser acompanhados"
+          caption="Formato preferido para o suporte na fé."
+          field="acompanhamento"
+          people={visible}
+          filters={filters}
+          onSelect={(key) => write(toggleFilter(filters, "pedido", key))}
+        />
+        <ChoicePanel
+          id="comunicados"
+          title="Por onde querem receber avisos"
+          caption="Meios preferidos para comunicados."
+          field="comunicados"
+          people={visible}
+          filters={filters}
+          onSelect={(key) => write(toggleFilter(filters, "pedido", key))}
+        />
+      </div>
+
+      <div className="pair">
+        <ChoicePanel
+          id="dimensoes"
+          title="Dimensões de maior interesse"
+          caption="O que mais desperta interesse na caminhada atual."
+          field="dimensoes"
+          people={visible}
+          filters={filters}
+          onSelect={(key) => write(toggleFilter(filters, "pedido", key))}
+        />
+        <ChoicePanel
+          id="responsabilidades"
+          title="O que mais ocupa o tempo fora do trabalho"
+          caption="Responsabilidades pessoais e familiares declaradas."
+          field="responsabilidades"
+          people={visible}
+          filters={filters}
+          onSelect={(key) => write(toggleFilter(filters, "pedido", key))}
+        />
+      </div>
+
+      <h2 className="section-title">Talentos, frentes e tempo</h2>
 
       <section className="panel" aria-labelledby="matrix-title">
         <div className="panel-head">
@@ -225,6 +346,42 @@ export function Dashboard() {
             selected={filters.donativo}
             onSelect={(key) => write(toggleFilter(filters, "donativo", key))}
           />
+        </section>
+      </div>
+
+      <h2 className="section-title">Ideias dos membros</h2>
+      <div className="trio">
+        <ThemePanel
+          field="crescer"
+          people={visible}
+          selected={filters.tema}
+          onSelect={(key) => write(toggleFilter(filters, "tema", key))}
+        />
+        <ThemePanel
+          field="dmFortalecer"
+          people={visible}
+          selected={filters.tema}
+          onSelect={(key) => write(toggleFilter(filters, "tema", key))}
+        />
+        <ThemePanel
+          field="conteudoSemanal"
+          people={visible}
+          selected={filters.tema}
+          onSelect={(key) => write(toggleFilter(filters, "tema", key))}
+        />
+      </div>
+      <div className="pair">
+        <ThemePanel
+          field="recursoNaoUsado"
+          people={visible}
+          selected={filters.tema}
+          onSelect={(key) => write(toggleFilter(filters, "tema", key))}
+        />
+        <section className="panel" aria-labelledby="method-title">
+          <div className="panel-head">
+            <h2 id="method-title">Como os temas foram codificados</h2>
+          </div>
+          <p className="method">{themeNote}</p>
         </section>
       </div>
 

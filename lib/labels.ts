@@ -33,6 +33,17 @@ const SHORT: Record<string, string> = {
   "No seu privado, WhatsApp": "WhatsApp no privado",
   "Grupos do WhatsApp": "Grupo de WhatsApp",
   "Canais de WhatsApp": "Canal de WhatsApp",
+  "Desenvolvimento dos meus dons, capacidades e potencialidades": "Desenvolver dons",
+  "Maior integração e fortalecimento dos vínculos de fraternidade com os membros":
+    "Fraternidade",
+  "Discernimento pessoal e orientação sobre os próximos passos da minha caminhada":
+    "Discernimento pessoal",
+  "Identificação de maneiras concretas de contribuir para o apostolado":
+    "Como contribuir na prática",
+  "Formação intelectual e aprofundamento de conhecimentos": "Formação intelectual",
+  "Retomada ou fortalecimento da minha participação na UL": "Retomar a participação",
+  "Aprofundamento da vida cristã e espiritual": "Vida espiritual",
+  "No momento, não identifico uma necessidade específica.": "Sem necessidade agora",
   Domingo: "Dom",
   "Segunda-feira": "Seg",
   "Terça-feira": "Ter",

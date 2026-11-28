@@ -12,7 +12,7 @@ export const TIER_LABEL: Record<TierId, string> = {
   baixo: "Baixo",
 };
 
-const COMPROMISSO_RANK: Record<string, number> = {
+export const COMPROMISSO_RANK: Record<string, number> = {
   "Compromisso semanal": 0,
   "Responsabilidade contínua": 1,
   "Compromisso quinzenal": 2,

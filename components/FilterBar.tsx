@@ -1,5 +1,7 @@
 import { meta, people } from "@/lib/dataset";
 import { shortLabel } from "@/lib/labels";
+import { SEGMENTS } from "@/lib/segments";
+import { themeFields, themeKey } from "@/lib/themes";
 import { TIER_IDS, TIER_LABEL } from "@/lib/tiers";
 import type { Filters } from "@/lib/types";
 
@@ -143,6 +145,49 @@ export function FilterBar({
           ))}
         </select>
       </label>
+      <label>
+        Perfil
+        <select
+          value={filters.perfil ?? ""}
+          onChange={(e) => onChange({ perfil: e.target.value || null })}
+        >
+          <option value="">Todos</option>
+          {SEGMENTS.map((s) => (
+            <option key={s.id} value={s.id}>
+              {s.label}
+            </option>
+          ))}
+        </select>
+      </label>
+      <label>
+        Tema das respostas
+        <select
+          value={filters.tema ?? ""}
+          onChange={(e) => onChange({ tema: e.target.value || null })}
+        >
+          <option value="">Todos</option>
+          {themeFields.map((field) => (
+            <optgroup key={field.id} label={field.label}>
+              {field.themes.map((t) => (
+                <option key={t.id} value={themeKey(field.id, t.id)}>
+                  {t.label}
+                </option>
+              ))}
+            </optgroup>
+          ))}
+        </select>
+      </label>
+      {filters.pedido ? (
+        <button
+          type="button"
+          className="chip"
+          data-on="true"
+          onClick={() => onChange({ pedido: null })}
+          title="Tirar este recorte"
+        >
+          {shortLabel(filters.pedido.split("|")[1])} ×
+        </button>
+      ) : null}
       <button type="button" className="chip" onClick={onClear}>
         Limpar recorte
       </button>

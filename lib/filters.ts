@@ -1,5 +1,7 @@
 import type { Filters, Person } from "@/lib/types";
 import { EMPTY_FILTERS } from "@/lib/dataset";
+import { segmentOf } from "@/lib/segments";
+import { hasTheme } from "@/lib/themes";
 import { classify } from "@/lib/tiers";
 
 export function filtersFromSearch(params: URLSearchParams): Filters {
@@ -21,6 +23,9 @@ export function filtersFromSearch(params: URLSearchParams): Filters {
     pessoa: get("pessoa"),
     tempo: get("tempo"),
     qualidade: get("qualidade"),
+    tema: get("tema"),
+    perfil: get("perfil"),
+    pedido: get("pedido"),
   };
 }
 
@@ -66,8 +71,33 @@ export function applyFilters(people: Person[], f: Filters): Person[] {
     }
     if (f.tempo && classify(p).tempo !== f.tempo) return false;
     if (f.qualidade && classify(p).qualidade !== f.qualidade) return false;
+    if (f.tema && !hasTheme(p, f.tema)) return false;
+    if (f.perfil && segmentOf(p) !== f.perfil) return false;
+    if (f.pedido && !hasChoice(p, f.pedido)) return false;
     return true;
   });
+}
+
+export const CHOICE_FIELDS = [
+  "apoio",
+  "motivacoes",
+  "acompanhamento",
+  "comunicados",
+  "responsabilidades",
+  "dimensoes",
+] as const;
+
+export type ChoiceField = (typeof CHOICE_FIELDS)[number];
+
+/** Chave do filtro `pedido`: "campo|opção". */
+export function choiceKey(field: ChoiceField, option: string): string {
+  return `${field}|${option}`;
+}
+
+export function hasChoice(person: Person, key: string): boolean {
+  const [field, option] = key.split("|");
+  if (!CHOICE_FIELDS.includes(field as ChoiceField) || !option) return false;
+  return person[field as ChoiceField].includes(option);
 }
 
 export function toggleFilter(

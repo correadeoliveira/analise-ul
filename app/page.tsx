@@ -1,10 +1,5 @@
-import { Suspense } from "react";
-import { Dashboard } from "@/components/Dashboard";
+import { Story } from "@/components/story/Story";
 
 export default function Page() {
-  return (
-    <Suspense fallback={<p className="empty">Abrindo o registro.</p>}>
-      <Dashboard />
-    </Suspense>
-  );
+  return <Story />;
 }

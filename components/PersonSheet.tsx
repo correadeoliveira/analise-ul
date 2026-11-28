@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { ReactNode } from "react";
 import { frontById, meta, regionLabel } from "@/lib/dataset";
 import { formatMean, frontShort, shortLabel, skillShort } from "@/lib/labels";
@@ -35,9 +36,11 @@ function Pills({ items }: { items: string[] }) {
 export function PersonSheet({
   person,
   onClose,
+  variant = "sheet",
 }: {
   person: Person;
-  onClose: () => void;
+  onClose?: () => void;
+  variant?: "sheet" | "page";
 }) {
   const skillEntries = meta.skills.map((skill) => ({
     ...skill,
@@ -45,9 +48,13 @@ export function PersonSheet({
   }));
   const ranking = classify(person);
   const primary = frontById(ranking.frentePrincipal);
+  const isPage = variant === "page";
 
   return (
-    <aside className="sheet" aria-label={`Ficha de ${person.name}`}>
+    <aside
+      className={isPage ? "member-page" : "sheet"}
+      aria-label={`Ficha de ${person.name}`}
+    >
       <div className="sheet-top">
         <div>
           <h2>{person.name}</h2>
@@ -59,10 +66,23 @@ export function PersonSheet({
             {person.distintivo ? "já recebeu o distintivo" : "ainda sem distintivo"}
           </p>
         </div>
-        <button type="button" className="close" onClick={onClose}>
-          Fechar
-        </button>
+        {isPage ? (
+          <Link href="/membros" className="close">
+            Todos os membros
+          </Link>
+        ) : (
+          <button type="button" className="close" onClick={onClose}>
+            Fechar
+          </button>
+        )}
       </div>
+      {isPage ? null : (
+        <p style={{ margin: "0 0 12px" }}>
+          <Link href={`/membros/${person.id}`} className="inline-cta">
+            Abrir o perfil completo
+          </Link>
+        </p>
+      )}
 
       <Block title="Formação e compromisso">
         <p>

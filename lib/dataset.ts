@@ -18,6 +18,9 @@ export const EMPTY_FILTERS: Filters = {
   pessoa: null,
   tempo: null,
   qualidade: null,
+  tema: null,
+  perfil: null,
+  pedido: null,
 };
 
 export function regionLabel(id: string): string {

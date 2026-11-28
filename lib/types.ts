@@ -86,4 +86,7 @@ export type Filters = {
   pessoa: string | null;
   tempo: string | null;
   qualidade: string | null;
+  tema: string | null;
+  perfil: string | null;
+  pedido: string | null;
 };
