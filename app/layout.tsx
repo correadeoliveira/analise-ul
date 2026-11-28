@@ -1,0 +1,35 @@
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import { Newsreader, Outfit } from "next/font/google";
+import "./globals.css";
+
+const outfit = Outfit({
+  subsets: ["latin"],
+  variable: "--font-sans",
+  display: "swap",
+});
+
+const newsreader = Newsreader({
+  subsets: ["latin"],
+  variable: "--font-serif",
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  title: "formulario-ul · União e Libertação",
+  description:
+    "Registro das respostas do Formularium para a coordenação da União e Libertação.",
+  robots: { index: false, follow: false, nocache: true },
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: ReactNode;
+}) {
+  return (
+    <html lang="pt-BR" className={`${outfit.variable} ${newsreader.variable}`}>
+      <body>{children}</body>
+    </html>
+  );
+}

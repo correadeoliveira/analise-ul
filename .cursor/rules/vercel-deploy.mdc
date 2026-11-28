@@ -1,0 +1,19 @@
+---
+description: Publicar na Vercel depois de cada build
+alwaysApply: true
+---
+
+# Deploy na Vercel
+
+Depois de qualquer `npm run build` ou mudança que vá para o site, publique na Vercel. Não deixe só o build local.
+
+O CLI global (`vercel` 65) falha com `fetch failed` nesta máquina. Use:
+
+```bash
+export PATH="/opt/homebrew/opt/node@22/bin:/opt/homebrew/bin:$PATH"
+npx --yes vercel@48.1.6 --prod --yes
+```
+
+O projeto é `formulario-ul` (https://formulario-ul.vercel.app). Não crie outro projeto. Confirme a URL. Não peça para o usuário publicar.
+
+Depois de cada bloco de trabalho, faça commit e push em `origin`. Não espere o usuário pedir. Não commite o Excel original nem arquivos com dado pessoal.

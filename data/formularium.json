@@ -1,0 +1,2932 @@
+{
+  "meta": {
+    "source": "FORMULARIUM_ União e Libertação (respostas).xlsx",
+    "periodStart": "2026-10-14",
+    "periodEnd": "2026-10-26",
+    "n": 23,
+    "note": "Respostas do Formularium. Sem e-mail, WhatsApp, endereço ou aniversário.",
+    "skills": [
+      {
+        "id": "teologia",
+        "label": "Teologia",
+        "group": "intelectual"
+      },
+      {
+        "id": "filosofia",
+        "label": "Filosofia",
+        "group": "intelectual"
+      },
+      {
+        "id": "analise",
+        "label": "Análise cultural e social",
+        "group": "intelectual"
+      },
+      {
+        "id": "pesquisa",
+        "label": "Pesquisa e investigação intelectual",
+        "group": "intelectual"
+      },
+      {
+        "id": "oratoria",
+        "label": "Oratória em público",
+        "group": "comunicacao"
+      },
+      {
+        "id": "cameras",
+        "label": "Apresentação diante das câmeras",
+        "group": "comunicacao"
+      },
+      {
+        "id": "escuta",
+        "label": "Escuta ativa e acolhimento",
+        "group": "comunicacao"
+      },
+      {
+        "id": "redacao",
+        "label": "Redação de artigos e ensaios",
+        "group": "comunicacao"
+      },
+      {
+        "id": "persuasiva",
+        "label": "Escrita persuasiva",
+        "group": "comunicacao"
+      },
+      {
+        "id": "roteiro",
+        "label": "Roteirização audiovisual",
+        "group": "digital"
+      },
+      {
+        "id": "design",
+        "label": "Design gráfico",
+        "group": "digital"
+      },
+      {
+        "id": "foto",
+        "label": "Fotografia / Filmagem",
+        "group": "digital"
+      },
+      {
+        "id": "edicao",
+        "label": "Edição de vídeo",
+        "group": "digital"
+      },
+      {
+        "id": "redes",
+        "label": "Publicação e gestão de redes sociais",
+        "group": "digital"
+      },
+      {
+        "id": "programacao",
+        "label": "Programação (código)",
+        "group": "digital"
+      },
+      {
+        "id": "eventos",
+        "label": "Organização de eventos",
+        "group": "gestao"
+      },
+      {
+        "id": "financeiro",
+        "label": "Gestão financeira e orçamentária",
+        "group": "gestao"
+      },
+      {
+        "id": "projetos",
+        "label": "Gestão de projetos",
+        "group": "gestao"
+      },
+      {
+        "id": "juridico",
+        "label": "Conhecimento jurídico-administrativo",
+        "group": "gestao"
+      },
+      {
+        "id": "prospeccao",
+        "label": "Prospecção de parceiros e instituições",
+        "group": "gestao"
+      },
+      {
+        "id": "manual",
+        "label": "Trabalho manual e esforço físico",
+        "group": "maos"
+      },
+      {
+        "id": "transporte",
+        "label": "Transporte e condução de veículos",
+        "group": "maos"
+      },
+      {
+        "id": "curadoria",
+        "label": "Curadoria cultural e artística",
+        "group": "maos"
+      }
+    ],
+    "skillGroups": [
+      {
+        "id": "intelectual",
+        "label": "Intelectual"
+      },
+      {
+        "id": "comunicacao",
+        "label": "Comunicação"
+      },
+      {
+        "id": "digital",
+        "label": "Digital"
+      },
+      {
+        "id": "gestao",
+        "label": "Gestão"
+      },
+      {
+        "id": "maos",
+        "label": "Mãos"
+      }
+    ],
+    "fronts": [
+      {
+        "id": "montfort",
+        "label": "São Luís Maria Grignion de Montfort",
+        "detail": "formação e acompanhamento da consagração mariana"
+      },
+      {
+        "id": "hugo-ricci",
+        "label": "Hugo de São Vitor e Matteo Ricci",
+        "detail": "atividade intelectual, universidades e formação"
+      },
+      {
+        "id": "carlo-acutis",
+        "label": "São Carlo Acutis",
+        "detail": "formações, catequese, procissões e apostolado junto ao público católico"
+      },
+      {
+        "id": "foucauld",
+        "label": "São Charles de Foucauld",
+        "detail": "caridade, ação de rua e serviço aos necessitados"
+      },
+      {
+        "id": "digital",
+        "label": "Frente Digital / Propaganda Fidei",
+        "detail": "conteúdo, redes, vídeo, site e evangelização digital"
+      },
+      {
+        "id": "tradicao-acao",
+        "label": "Tradição e Ação",
+        "detail": "tradição católica, doutrina, liturgia e produção de conteúdo"
+      },
+      {
+        "id": "profeta-elias",
+        "label": "Profeta Elias",
+        "detail": "diálogo com evangélicos, estudo e perscruta bíblica"
+      },
+      {
+        "id": "espirito-familia",
+        "label": "Espírito de Família",
+        "detail": "famílias, casais e formação"
+      },
+      {
+        "id": "pro-vida",
+        "label": "Pró-Vida",
+        "detail": "valorização da vida e iniciativas concretas"
+      },
+      {
+        "id": "operacional",
+        "label": "Apoio operacional, secretaria ou logística",
+        "detail": ""
+      },
+      {
+        "id": "orientar",
+        "label": "Ainda não sei; desejo ser orientado",
+        "detail": ""
+      },
+      {
+        "id": "atividades-grupo",
+        "label": "Atividades de grupo",
+        "detail": ""
+      }
+    ],
+    "days": [
+      "Domingo",
+      "Segunda-feira",
+      "Terça-feira",
+      "Quarta-feira",
+      "Quinta-feira",
+      "Sexta-feira",
+      "Sábado"
+    ],
+    "periods": [
+      "Manhã",
+      "Tarde",
+      "Noite"
+    ],
+    "regions": [
+      {
+        "id": "zona-leste",
+        "label": "Zona leste"
+      },
+      {
+        "id": "abc",
+        "label": "ABC"
+      },
+      {
+        "id": "oeste-osasco",
+        "label": "Oeste / Osasco"
+      },
+      {
+        "id": "outro",
+        "label": "Outra região"
+      }
+    ]
+  },
+  "people": [
+    {
+      "id": "matheus",
+      "name": "Matheus",
+      "submittedAt": "2026-10-14T19:26:24.585000",
+      "region": "outro",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Tenho uma base, mas desejo aprofundá-la.",
+      "apoio": [
+        "Maior integração e fortalecimento dos vínculos de fraternidade com os membros",
+        "Identificação de maneiras concretas de contribuir para o apostolado",
+        "Formação intelectual e aprofundamento de conhecimentos",
+        "Retomada ou fortalecimento da minha participação na UL",
+        "Aprofundamento da vida cristã e espiritual"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Fraternidade e convivência com os demais membros",
+        "Apostolado e evangelização",
+        "Formação intelectual"
+      ],
+      "crescer": "Formação intelectual",
+      "acompanhamento": [
+        "Conversas individuais presenciais"
+      ],
+      "skills": {
+        "teologia": 3,
+        "filosofia": 3,
+        "analise": 4,
+        "pesquisa": 5,
+        "oratoria": 4,
+        "cameras": 4,
+        "escuta": 5,
+        "redacao": 3,
+        "persuasiva": 2,
+        "roteiro": 3,
+        "design": 3,
+        "foto": 3,
+        "edicao": 2,
+        "redes": 2,
+        "programacao": 5,
+        "eventos": 2,
+        "financeiro": 2,
+        "projetos": 4,
+        "juridico": 2,
+        "prospeccao": 1,
+        "manual": 5,
+        "transporte": 3,
+        "curadoria": 4
+      },
+      "profissao": "Analista de redes",
+      "disponibilidade": {
+        "Domingo": [
+          "Tarde",
+          "Noite"
+        ],
+        "Sábado": [
+          "Tarde",
+          "Noite"
+        ]
+      },
+      "compromisso": "Minha disponibilidade varia; prefiro receber demandas conforme possível",
+      "ocupacao": "Trabalho como empregado",
+      "responsabilidades": [
+        "Cuidado dos pais ou de outros familiares",
+        "Responsabilidades domésticas"
+      ],
+      "consideracao": null,
+      "dons": "Minhas mãos, capacidade de executar funções, elaborar planos e ideias com outros membros e gerir pequenos grupos",
+      "frentes": [
+        "digital",
+        "montfort",
+        "hugo-ricci",
+        "atividades-grupo"
+      ],
+      "situacaoFrentes": "Tenho interesse, mas ainda preciso discernir onde e como contribuir.",
+      "contribuir": "Preciso pensar sobre",
+      "publicos": [
+        "Pessoas de outras tradições religiosas",
+        "Pessoas sem religião",
+        "Universitários",
+        "Católicos",
+        "Jovens"
+      ],
+      "conteudoSemanal": "Coletando pautas e temas",
+      "dmPrioridades": [
+        "Constituição de uma reserva financeira para necessidades futuras.",
+        "Organização de encontros e atividades apostólicas.",
+        "Aquisição de materiais necessários às atividades.",
+        "Manutenção das despesas correntes da UL.",
+        "Produção e divulgação de conteúdo.",
+        "Ações de caridade e voluntariado."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Ainda não comecei a contribuir.",
+      "dmNecessidade": [
+        "No momento, não tenho nenhuma necessidade financeira a indicar"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": "Demonstrar claramente para onde está sendo direcionado e trazer a sensação de participação no ato",
+      "comunicados": [
+        "No seu privado, WhatsApp",
+        "Grupos do WhatsApp"
+      ],
+      "motivacoes": [
+        "Aprofundar minha vida cristã e viver mais coerentemente minhas convicções",
+        "Participar de iniciativas intelectuais, culturais, sociais ou públicas",
+        "Servir aos outros e contribuir para iniciativas de interesse comum",
+        "Fortalecer os vínculos de fraternidade com os demais membros",
+        "Desenvolver capacidades e adquirir novas experiências",
+        "Contribuir para a missão e o apostolado da UL"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Formação intelectual, atividades em grupo, fraternidade, apostolado",
+      "favorecer": "Preciso pensar sobre",
+      "recursoNaoUsado": "No momento não"
+    },
+    {
+      "id": "renan-ghelfi",
+      "name": "Renan Ghelfi",
+      "submittedAt": "2026-10-15T09:29:25.098000",
+      "region": "zona-leste",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Tenho uma base, mas desejo aprofundá-la.",
+      "apoio": [
+        "Formação intelectual e aprofundamento de conhecimentos",
+        "Retomada ou fortalecimento da minha participação na UL",
+        "Aprofundamento da vida cristã e espiritual"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Caridade e serviço aos necessitados",
+        "Apostolado e evangelização",
+        "Vida espiritual e oração"
+      ],
+      "crescer": "Em todos os sentidos possíveis",
+      "acompanhamento": [
+        "Materiais e recomendações para estudo individual",
+        "Conversas individuais presenciais",
+        "Orientação por mensagens"
+      ],
+      "skills": {
+        "teologia": 2,
+        "filosofia": 1,
+        "analise": 2,
+        "pesquisa": 1,
+        "oratoria": 2,
+        "cameras": 3,
+        "escuta": 4,
+        "redacao": 2,
+        "persuasiva": 2,
+        "roteiro": 3,
+        "design": 3,
+        "foto": 3,
+        "edicao": 2,
+        "redes": 2,
+        "programacao": 1,
+        "eventos": 3,
+        "financeiro": 2,
+        "projetos": 3,
+        "juridico": 1,
+        "prospeccao": 2,
+        "manual": 5,
+        "transporte": 5,
+        "curadoria": 2
+      },
+      "profissao": null,
+      "disponibilidade": {
+        "Domingo": [
+          "Tarde",
+          "Noite"
+        ],
+        "Segunda-feira": [
+          "Noite"
+        ],
+        "Terça-feira": [
+          "Noite"
+        ],
+        "Quarta-feira": [
+          "Noite"
+        ],
+        "Quinta-feira": [
+          "Noite"
+        ],
+        "Sexta-feira": [
+          "Noite"
+        ],
+        "Sábado": [
+          "Tarde",
+          "Noite"
+        ]
+      },
+      "compromisso": "Minha disponibilidade varia; prefiro receber demandas conforme possível",
+      "ocupacao": "Trabalho como empregado",
+      "responsabilidades": [
+        "Namoro ou noivado"
+      ],
+      "consideracao": null,
+      "dons": null,
+      "frentes": [
+        "carlo-acutis",
+        "digital"
+      ],
+      "situacaoFrentes": "Já atuo em uma ou mais frentes e desejo continuar.",
+      "contribuir": "De toda maneira possível! E.M está disposto para o que o Grupo precisar",
+      "publicos": [
+        "Evangélicos / protestantes",
+        "Pessoas sem religião",
+        "Católicos",
+        "Jovens"
+      ],
+      "conteudoSemanal": null,
+      "dmPrioridades": [
+        "Organização de encontros e atividades apostólicas.",
+        "Produção e divulgação de conteúdo."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Contribuo ocasionalmente, sem regularidade definida.",
+      "dmNecessidade": [
+        "Aquisição de livros e materiais de estudo"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": null,
+      "comunicados": [
+        "No seu privado, WhatsApp",
+        "Reuniões Presenciais",
+        "Grupos do WhatsApp"
+      ],
+      "motivacoes": [
+        "Aprofundar minha vida cristã e viver mais coerentemente minhas convicções",
+        "Servir aos outros e contribuir para iniciativas de interesse comum",
+        "Desenvolver capacidades e adquirir novas experiências",
+        "Contribuir para a missão e o apostolado da UL"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": null,
+      "favorecer": "Comunicação",
+      "recursoNaoUsado": "Por enquanto não"
+    },
+    {
+      "id": "jhonata-volpato",
+      "name": "Jhonata Volpato",
+      "submittedAt": "2026-10-15T10:55:10.281000",
+      "region": "abc",
+      "vertente": "Protestante / evangélico",
+      "distintivo": true,
+      "formacao": "Prefiro conversar pessoalmente sobre isso.",
+      "apoio": [
+        "Maior integração e fortalecimento dos vínculos de fraternidade com os membros",
+        "Desenvolvimento dos meus dons, capacidades e potencialidades",
+        "Formação intelectual e aprofundamento de conhecimentos",
+        "Aprofundamento da vida cristã e espiritual"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Diplomacia e diálogo com diferentes pessoas e instituições",
+        "Fraternidade e convivência com os demais membros",
+        "Desenvolvimento de dons, talentos e capacidades",
+        "Caridade e serviço aos necessitados",
+        "Apostolado e evangelização",
+        "Vida espiritual e oração",
+        "Formação intelectual"
+      ],
+      "crescer": "Aprofundamento da vida cristã e espiritual\nFormação intelectual e aprofundamento de conhecimentos\nDesenvolvimento dos meus dons, capacidades e potencialidades\nMaior integração e fortalecimento dos vínculos de fraternidade com os membros",
+      "acompanhamento": [
+        "Materiais e recomendações para estudo individual",
+        "Participação em grupos de estudo ou discussão",
+        "Conversas individuais presenciais",
+        "Encontros presenciais coletivos"
+      ],
+      "skills": {
+        "teologia": 4,
+        "filosofia": 3,
+        "analise": 3,
+        "pesquisa": 5,
+        "oratoria": 2,
+        "cameras": 2,
+        "escuta": 5,
+        "redacao": 5,
+        "persuasiva": 4,
+        "roteiro": 3,
+        "design": 3,
+        "foto": 2,
+        "edicao": 3,
+        "redes": 3,
+        "programacao": 4,
+        "eventos": 3,
+        "financeiro": 3,
+        "projetos": 3,
+        "juridico": 1,
+        "prospeccao": 2,
+        "manual": 5,
+        "transporte": 3,
+        "curadoria": 5
+      },
+      "profissao": "Estudante",
+      "disponibilidade": {
+        "Sábado": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ]
+      },
+      "compromisso": "Coordenação de uma atividade ou projeto",
+      "ocupacao": "Autônomo/estudos",
+      "responsabilidades": [
+        "Cuidados com a saúde ou tratamentos",
+        "Responsabilidades domésticas"
+      ],
+      "consideracao": null,
+      "dons": null,
+      "frentes": [
+        "hugo-ricci",
+        "tradicao-acao",
+        "foucauld",
+        "profeta-elias",
+        "pro-vida"
+      ],
+      "situacaoFrentes": "Já atuo em uma ou mais frentes e desejo continuar.",
+      "contribuir": null,
+      "publicos": [
+        "Pessoas de outras tradições religiosas",
+        "Pessoas em situação de vulnerabilidade",
+        "Evangélicos / protestantes",
+        "Lideranças institucionais",
+        "Sacerdotes / religiosos",
+        "Pessoas sem religião",
+        "Universitários",
+        "Acadêmicos",
+        "Católicos",
+        "Ortodoxos",
+        "Jovens"
+      ],
+      "conteudoSemanal": "Grupos responsáveis pela produção em cada formação",
+      "dmPrioridades": [
+        "Constituição de uma reserva financeira para necessidades futuras.",
+        "Aquisição de materiais necessários às atividades.",
+        "Manutenção das despesas correntes da UL.",
+        "Produção e divulgação de conteúdo.",
+        "Ações de caridade e voluntariado."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Contribuo regularmente.",
+      "dmNecessidade": [
+        "Despesas para participação em eventos e atividades apostólicas",
+        "Auxílio com despesas de transporte para atividades da UL",
+        "Aquisição de livros e materiais de estudo"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": "Divulgação das atividades que se utilizam dos donativos + prestação de contas. Conscientizar sobre o custo das ações + formação acerca da caridade cristã",
+      "comunicados": [
+        "Reuniões por chamada de vídeo",
+        "No seu privado, WhatsApp",
+        "Reuniões Presenciais",
+        "Grupos do WhatsApp",
+        "Canais de WhatsApp"
+      ],
+      "motivacoes": [
+        "Aprofundar minha vida cristã e viver mais coerentemente minhas convicções",
+        "Ampliar meu círculo de relações e conhecer pessoas com interesses afins",
+        "Participar de iniciativas intelectuais, culturais, sociais ou públicas",
+        "Servir aos outros e contribuir para iniciativas de interesse comum",
+        "Assumir responsabilidades e colaborar na condução das iniciativas",
+        "Fortalecer os vínculos de fraternidade com os demais membros",
+        "Colocar meus dons, conhecimentos e experiências a serviço",
+        "Desenvolver capacidades e adquirir novas experiências",
+        "Contribuir para a missão e o apostolado da UL"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": null,
+      "favorecer": null,
+      "recursoNaoUsado": null
+    },
+    {
+      "id": "etore-cagno",
+      "name": "Étore Cagno",
+      "submittedAt": "2026-10-15T14:17:28.022000",
+      "region": "zona-leste",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Tenho formação aprofundada em alguns campos específicos.",
+      "apoio": [
+        "Discernimento pessoal e orientação sobre os próximos passos da minha caminhada",
+        "Maior integração e fortalecimento dos vínculos de fraternidade com os membros",
+        "Identificação de maneiras concretas de contribuir para o apostolado",
+        "Desenvolvimento dos meus dons, capacidades e potencialidades",
+        "Formação intelectual e aprofundamento de conhecimentos",
+        "Aprofundamento da vida cristã e espiritual"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Diplomacia e diálogo com diferentes pessoas e instituições",
+        "Desenvolvimento de dons, talentos e capacidades",
+        "Apostolado e evangelização",
+        "Vida espiritual e oração"
+      ],
+      "crescer": "Desenvolvimento da nobreza interior, seriedade e consistência/disciplina. Profissional também.",
+      "acompanhamento": [
+        "Não tenho preferência"
+      ],
+      "skills": {
+        "teologia": 4,
+        "filosofia": 3,
+        "analise": 4,
+        "pesquisa": 3,
+        "oratoria": 4,
+        "cameras": 3,
+        "escuta": 3,
+        "redacao": 4,
+        "persuasiva": 3,
+        "roteiro": 4,
+        "design": 4,
+        "foto": 2,
+        "edicao": 4,
+        "redes": 3,
+        "programacao": 3,
+        "eventos": 4,
+        "financeiro": 2,
+        "projetos": 3,
+        "juridico": 1,
+        "prospeccao": 5,
+        "manual": 3,
+        "transporte": 1,
+        "curadoria": 5
+      },
+      "profissao": null,
+      "disponibilidade": {
+        "Domingo": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ],
+        "Segunda-feira": [
+          "Noite"
+        ],
+        "Quarta-feira": [
+          "Noite"
+        ],
+        "Sexta-feira": [
+          "Noite"
+        ],
+        "Sábado": [
+          "Tarde",
+          "Noite"
+        ]
+      },
+      "compromisso": "Responsabilidade contínua",
+      "ocupacao": "Trabalho como empregado",
+      "responsabilidades": [
+        "Responsabilidades domésticas"
+      ],
+      "consideracao": null,
+      "dons": null,
+      "frentes": [
+        "digital",
+        "montfort"
+      ],
+      "situacaoFrentes": "Já atuo em uma ou mais frentes e desejo continuar.",
+      "contribuir": null,
+      "publicos": [
+        "Pessoas de outras tradições religiosas",
+        "Empresários e profissionais",
+        "Lideranças institucionais",
+        "Católicos",
+        "Jovens"
+      ],
+      "conteudoSemanal": null,
+      "dmPrioridades": [
+        "Constituição de uma reserva financeira para necessidades futuras.",
+        "Aquisição de materiais necessários às atividades.",
+        "Manutenção das despesas correntes da UL.",
+        "Produção e divulgação de conteúdo."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Contribuo regularmente.",
+      "dmNecessidade": [
+        "Aquisição de materiais necessários à realização de atividades da UL",
+        "Despesas para participação em eventos e atividades apostólicas"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": null,
+      "comunicados": [
+        "No seu privado, WhatsApp",
+        "E-mail / Newsletter",
+        "Grupos do WhatsApp"
+      ],
+      "motivacoes": [
+        "Aprofundar minha vida cristã e viver mais coerentemente minhas convicções",
+        "Ampliar meu círculo de relações e conhecer pessoas com interesses afins",
+        "Participar de iniciativas intelectuais, culturais, sociais ou públicas",
+        "Servir aos outros e contribuir para iniciativas de interesse comum",
+        "Assumir responsabilidades e colaborar na condução das iniciativas",
+        "Fortalecer os vínculos de fraternidade com os demais membros",
+        "Colocar meus dons, conhecimentos e experiências a serviço",
+        "Desenvolver capacidades e adquirir novas experiências",
+        "Contribuir para a missão e o apostolado da UL"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": null,
+      "favorecer": null,
+      "recursoNaoUsado": null
+    },
+    {
+      "id": "paulo-marcelo-de-oliveira-garcia",
+      "name": "Paulo Marcelo de Oliveira Garcia",
+      "submittedAt": "2026-10-15T21:00:01.485000",
+      "region": "zona-leste",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Tenho formação aprofundada em alguns campos específicos.",
+      "apoio": [
+        "Aprofundamento da vida cristã e espiritual"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Diplomacia e diálogo com diferentes pessoas e instituições",
+        "Fraternidade e convivência com os demais membros",
+        "Desenvolvimento de dons, talentos e capacidades",
+        "Caridade e serviço aos necessitados",
+        "Apostolado e evangelização",
+        "Vida espiritual e oração",
+        "Formação intelectual"
+      ],
+      "crescer": "Vida espiritual e virtudes",
+      "acompanhamento": [
+        "Materiais e recomendações para estudo individual",
+        "Conversas individuais presenciais",
+        "Orientação por mensagens"
+      ],
+      "skills": {
+        "teologia": 4,
+        "filosofia": 3,
+        "analise": 5,
+        "pesquisa": 4,
+        "oratoria": 4,
+        "cameras": 4,
+        "escuta": 3,
+        "redacao": 5,
+        "persuasiva": 5,
+        "roteiro": 3,
+        "design": 1,
+        "foto": 1,
+        "edicao": 2,
+        "redes": 3,
+        "programacao": 1,
+        "eventos": 3,
+        "financeiro": 1,
+        "projetos": 3,
+        "juridico": 1,
+        "prospeccao": 3,
+        "manual": 1,
+        "transporte": 1,
+        "curadoria": 4
+      },
+      "profissao": "Redator e Professor",
+      "disponibilidade": {
+        "Domingo": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ],
+        "Segunda-feira": [
+          "Noite"
+        ],
+        "Quarta-feira": [
+          "Noite"
+        ],
+        "Quinta-feira": [
+          "Noite"
+        ],
+        "Sexta-feira": [
+          "Noite"
+        ],
+        "Sábado": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ]
+      },
+      "compromisso": "Minha disponibilidade varia; prefiro receber demandas conforme possível",
+      "ocupacao": "Trabalho como empregado",
+      "responsabilidades": [
+        "Cuidados com a saúde ou tratamentos"
+      ],
+      "consideracao": "Catequeses semanais",
+      "dons": "Apostolado de contato com o público, eventos, coordenar grupos",
+      "frentes": [
+        "digital",
+        "tradicao-acao"
+      ],
+      "situacaoFrentes": "Já atuo em uma ou mais frentes e desejo continuar.",
+      "contribuir": "Atividades concretas para fazer",
+      "publicos": [
+        "Pessoas de outras tradições religiosas",
+        "Evangélicos / protestantes",
+        "Pessoas sem religião",
+        "Universitários",
+        "Acadêmicos",
+        "Católicos",
+        "Ortodoxos",
+        "Jovens"
+      ],
+      "conteudoSemanal": "Reunir todos numa sala quinzenalmente",
+      "dmPrioridades": [
+        "Organização de encontros e atividades apostólicas.",
+        "Manutenção das despesas correntes da UL.",
+        "Ações de caridade e voluntariado."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Contribuo regularmente.",
+      "dmNecessidade": [
+        "No momento, não tenho nenhuma necessidade financeira a indicar"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": "Compreensão da missão, calendário claro e objetivo de atividades semestrais. Projetos tem que andar para mostrar que estamos com ações em movimento.",
+      "comunicados": [
+        "Grupos do WhatsApp",
+        "Canais de WhatsApp"
+      ],
+      "motivacoes": [
+        "Aprofundar minha vida cristã e viver mais coerentemente minhas convicções",
+        "Participar de iniciativas intelectuais, culturais, sociais ou públicas",
+        "Colocar meus dons, conhecimentos e experiências a serviço",
+        "Desenvolver capacidades e adquirir novas experiências",
+        "Contribuir para a missão e o apostolado da UL"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Crescimento da nossa evangelização e ação nas redes sociais",
+      "favorecer": "Com materiais de estudo e direcionamento",
+      "recursoNaoUsado": "Dar mais aulas ao público"
+    },
+    {
+      "id": "victor-alberti-de-carvalho",
+      "name": "Victor Alberti de Carvalho",
+      "submittedAt": "2026-10-15T21:07:04.473000",
+      "region": "outro",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Tenho uma base, mas desejo aprofundá-la.",
+      "apoio": [
+        "No momento, não identifico uma necessidade específica."
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Vida espiritual e oração",
+        "Formação intelectual"
+      ],
+      "crescer": "Aspectos intelectuais e espirituais em geral",
+      "acompanhamento": [
+        "Não tenho preferência"
+      ],
+      "skills": {
+        "teologia": 2,
+        "filosofia": 4,
+        "analise": 3,
+        "pesquisa": 4,
+        "oratoria": 4,
+        "cameras": 3,
+        "escuta": 1,
+        "redacao": 4,
+        "persuasiva": 3,
+        "roteiro": 3,
+        "design": 1,
+        "foto": 1,
+        "edicao": 1,
+        "redes": 1,
+        "programacao": 1,
+        "eventos": 2,
+        "financeiro": 1,
+        "projetos": 3,
+        "juridico": 3,
+        "prospeccao": 1,
+        "manual": 1,
+        "transporte": 1,
+        "curadoria": 2
+      },
+      "profissao": null,
+      "disponibilidade": {
+        "Domingo": [
+          "Tarde",
+          "Noite"
+        ],
+        "Sábado": [
+          "Tarde",
+          "Noite"
+        ]
+      },
+      "compromisso": "Minha disponibilidade varia; prefiro receber demandas conforme possível",
+      "ocupacao": "Dedico-me aos estudos",
+      "responsabilidades": [
+        "Responsabilidades domésticas"
+      ],
+      "consideracao": null,
+      "dons": "Escrita e fala.",
+      "frentes": [
+        "hugo-ricci"
+      ],
+      "situacaoFrentes": "Já atuo em uma ou mais frentes e desejo continuar.",
+      "contribuir": "Escrevendo e gravando vídeos.",
+      "publicos": [
+        "Pessoas de outras tradições religiosas",
+        "Pessoas sem religião",
+        "Universitários",
+        "Acadêmicos"
+      ],
+      "conteudoSemanal": "Faria um tutorial de edição prática de vídeos e carrosseis.",
+      "dmPrioridades": [
+        "Não tenho uma opinião formada sobre o assunto."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Ainda não comecei a contribuir.",
+      "dmNecessidade": [
+        "No momento, não tenho nenhuma necessidade financeira a indicar"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": null,
+      "comunicados": [
+        "Grupos do WhatsApp",
+        "Canais de WhatsApp"
+      ],
+      "motivacoes": [
+        "Aprofundar minha vida cristã e viver mais coerentemente minhas convicções",
+        "Participar de iniciativas intelectuais, culturais, sociais ou públicas",
+        "Desenvolver capacidades e adquirir novas experiências",
+        "Contribuir para a missão e o apostolado da UL"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Tenho a expectativa que o grupo hugo de sao vitor dará certo até o final do ano",
+      "favorecer": "Estando sempre disposta, como já está, a entender as condições para a atuação concreta apostólica de seus membros.",
+      "recursoNaoUsado": null
+    },
+    {
+      "id": "richard-silva",
+      "name": "Richard Silva",
+      "submittedAt": "2026-10-15T21:08:38.214000",
+      "region": "zona-leste",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Estou começando.",
+      "apoio": [
+        "Aprofundamento da vida cristã e espiritual"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Caridade e serviço aos necessitados",
+        "Vida espiritual e oração"
+      ],
+      "crescer": "Vida de oração",
+      "acompanhamento": [
+        "Conversas individuais presenciais"
+      ],
+      "skills": {
+        "teologia": 2,
+        "filosofia": 2,
+        "analise": 2,
+        "pesquisa": 2,
+        "oratoria": 1,
+        "cameras": 1,
+        "escuta": 4,
+        "redacao": 1,
+        "persuasiva": 1,
+        "roteiro": 1,
+        "design": 4,
+        "foto": 1,
+        "edicao": 3,
+        "redes": 1,
+        "programacao": 1,
+        "eventos": 1,
+        "financeiro": 4,
+        "projetos": 3,
+        "juridico": 1,
+        "prospeccao": 1,
+        "manual": 5,
+        "transporte": 1,
+        "curadoria": 4
+      },
+      "profissao": "Analista de importação",
+      "disponibilidade": {
+        "Domingo": [
+          "Manhã",
+          "Tarde"
+        ],
+        "Sábado": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ]
+      },
+      "compromisso": "Tarefas pontuais",
+      "ocupacao": "Trabalho como empregado",
+      "responsabilidades": [
+        "Cuidado dos pais ou de outros familiares"
+      ],
+      "consideracao": null,
+      "dons": "No trabalho braçal",
+      "frentes": [
+        "digital",
+        "tradicao-acao",
+        "foucauld",
+        "orientar"
+      ],
+      "situacaoFrentes": "Já atuo em uma ou mais frentes e desejo continuar.",
+      "contribuir": "Ajudar na vida de oração do demais",
+      "publicos": [
+        "Católicos"
+      ],
+      "conteudoSemanal": "Ajudaria na edição de vídeos",
+      "dmPrioridades": [
+        "Constituição de uma reserva financeira para necessidades futuras.",
+        "Aquisição de materiais necessários às atividades.",
+        "Manutenção das despesas correntes da UL.",
+        "Ações de caridade e voluntariado."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Contribuo ocasionalmente, sem regularidade definida.",
+      "dmNecessidade": [
+        "No momento, não tenho nenhuma necessidade financeira a indicar"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": null,
+      "comunicados": [
+        "Grupos do WhatsApp"
+      ],
+      "motivacoes": [
+        "Aprofundar minha vida cristã e viver mais coerentemente minhas convicções",
+        "Servir aos outros e contribuir para iniciativas de interesse comum"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Crescer no meio digital e na oração",
+      "favorecer": "Promovendo retiros",
+      "recursoNaoUsado": null
+    },
+    {
+      "id": "caio-colosso",
+      "name": "Caio Colosso",
+      "submittedAt": "2026-10-15T22:06:14.792000",
+      "region": "abc",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Tenho uma caminhada de formação consistente.",
+      "apoio": [
+        "Maior integração e fortalecimento dos vínculos de fraternidade com os membros",
+        "Identificação de maneiras concretas de contribuir para o apostolado",
+        "Formação intelectual e aprofundamento de conhecimentos",
+        "Retomada ou fortalecimento da minha participação na UL",
+        "Aprofundamento da vida cristã e espiritual"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Diplomacia e diálogo com diferentes pessoas e instituições",
+        "Fraternidade e convivência com os demais membros",
+        "Desenvolvimento de dons, talentos e capacidades",
+        "Caridade e serviço aos necessitados",
+        "Apostolado e evangelização"
+      ],
+      "crescer": "Desenvolver o apostolado",
+      "acompanhamento": [
+        "Conversas individuais presenciais",
+        "Encontros presenciais coletivos"
+      ],
+      "skills": {
+        "teologia": 2,
+        "filosofia": 2,
+        "analise": 5,
+        "pesquisa": 3,
+        "oratoria": 2,
+        "cameras": 1,
+        "escuta": 3,
+        "redacao": 3,
+        "persuasiva": 2,
+        "roteiro": 4,
+        "design": 4,
+        "foto": 3,
+        "edicao": 3,
+        "redes": 5,
+        "programacao": 5,
+        "eventos": 4,
+        "financeiro": 5,
+        "projetos": 5,
+        "juridico": 1,
+        "prospeccao": 5,
+        "manual": 5,
+        "transporte": 5,
+        "curadoria": 2
+      },
+      "profissao": "Analista de CRM e Pesquisador",
+      "disponibilidade": {
+        "Sábado": [
+          "Tarde",
+          "Noite"
+        ]
+      },
+      "compromisso": "Minha disponibilidade varia; prefiro receber demandas conforme possível",
+      "ocupacao": "Atualmente trabalho e estudo, além de projetos paralelos.",
+      "responsabilidades": [
+        "Cuidado e educação dos filhos",
+        "Responsabilidades domésticas",
+        "Matrimônio e vida conjugal"
+      ],
+      "consideracao": "Familiar, minha esposa está grávida",
+      "dons": "Elites análogas.",
+      "frentes": [
+        "pro-vida",
+        "espirito-familia",
+        "operacional",
+        "orientar"
+      ],
+      "situacaoFrentes": "Tenho interesse, mas ainda preciso discernir onde e como contribuir.",
+      "contribuir": "Auxiliando com que puder",
+      "publicos": [
+        "Católicos",
+        "Famílias"
+      ],
+      "conteudoSemanal": "Organizaria o plano de publicação",
+      "dmPrioridades": [
+        "Organização de encontros e atividades apostólicas.",
+        "Aquisição de materiais necessários às atividades.",
+        "Manutenção das despesas correntes da UL.",
+        "Produção e divulgação de conteúdo.",
+        "Ações de caridade e voluntariado."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Já contribuí, mas atualmente não contribuo.",
+      "dmNecessidade": [],
+      "dmNecessidadeExtra": "Só estou sem dinheiro no momento mas tudo.",
+      "dmFortalecer": "Ações concretas toda semana",
+      "comunicados": [
+        "E-mail / Newsletter",
+        "Grupos do WhatsApp"
+      ],
+      "motivacoes": [
+        "Aprofundar minha vida cristã e viver mais coerentemente minhas convicções",
+        "Ampliar meu círculo de relações e conhecer pessoas com interesses afins",
+        "Participar de iniciativas intelectuais, culturais, sociais ou públicas",
+        "Servir aos outros e contribuir para iniciativas de interesse comum",
+        "Assumir responsabilidades e colaborar na condução das iniciativas",
+        "Fortalecer os vínculos de fraternidade com os demais membros",
+        "Colocar meus dons, conhecimentos e experiências a serviço",
+        "Desenvolver capacidades e adquirir novas experiências",
+        "Contribuir para a missão e o apostolado da UL"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Crescimento",
+      "favorecer": "Ficando mais próximo",
+      "recursoNaoUsado": "Ciência de dados"
+    },
+    {
+      "id": "joao-leonardo-fainberg",
+      "name": "João Leonardo Fainberg",
+      "submittedAt": "2026-10-15T23:15:00.049000",
+      "region": "abc",
+      "vertente": "Católico romano",
+      "distintivo": false,
+      "formacao": "Estou começando.",
+      "apoio": [
+        "Aprofundamento da vida cristã e espiritual"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Fraternidade e convivência com os demais membros"
+      ],
+      "crescer": "Estou fazendo catequese ainda, então acho que espirituais. Coisas como: O que rezar, quando e como são interessantes para mim.",
+      "acompanhamento": [
+        "Não tenho preferência"
+      ],
+      "skills": {
+        "teologia": 1,
+        "filosofia": 2,
+        "analise": 2,
+        "pesquisa": 1,
+        "oratoria": 3,
+        "cameras": 3,
+        "escuta": 2,
+        "redacao": 1,
+        "persuasiva": 1,
+        "roteiro": 1,
+        "design": 1,
+        "foto": 2,
+        "edicao": 1,
+        "redes": 1,
+        "programacao": 1,
+        "eventos": 3,
+        "financeiro": 2,
+        "projetos": 3,
+        "juridico": 1,
+        "prospeccao": 2,
+        "manual": 3,
+        "transporte": 4,
+        "curadoria": 1
+      },
+      "profissao": "Faço engenharia e trabalho com confecção de uniformes",
+      "disponibilidade": {
+        "Domingo": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ]
+      },
+      "compromisso": "Minha disponibilidade varia; prefiro receber demandas conforme possível",
+      "ocupacao": "Estou estudando e trabalhando",
+      "responsabilidades": [
+        "Cuidado dos pais ou de outros familiares",
+        "Responsabilidades domésticas",
+        "Namoro ou noivado"
+      ],
+      "consideracao": null,
+      "dons": "Não sei se compreendi 100% da pergunta, mas gostaria de apoiar a UL externa e pontualmente. Se me pedissem para irmos para algum evento ou coisa parecida (como foi em Aparecida 2024, por exemplo) posso verificar minha disponibilidade e levar o pessoal de carro. No mais, não consigo reconhecer um dom mesmo. Talvez coisas como inglês e física. Mas até aí, como eu vou aplicar isso em prol da UL? Mas assim, no que precisarem de ajuda, penso que podem me chamar. Se eu souber fazer e tiver disponibilidade, ajudo sim 👍",
+      "frentes": [
+        "operacional"
+      ],
+      "situacaoFrentes": "Não pretendo assumir uma frente neste momento.",
+      "contribuir": "Como havia comentado pensei em situações como: \n\n\"João, consegue nos levar até lugar X dia tal?\" \n\"João, você tem um microfone/tripé/ring light, ... para emprestar?\"\n\"João, consegue ajudar a gente a arrumar um galpão dia tal?\"\n\nSabendo fazer, tendo as ferramentas necessárias e disponibilidade, ajudo sim.",
+      "publicos": [
+        "Pessoas de outras tradições religiosas",
+        "Evangélicos / protestantes",
+        "Pessoas sem religião",
+        "Universitários",
+        "Católicos",
+        "Ortodoxos",
+        "Famílias",
+        "Jovens"
+      ],
+      "conteudoSemanal": "Acredito que os senhores tenham canal do youtube. Criaria uma espécie de quadro \"Comentando atualidades\" tendo 1 correspondente. A mesma pessoa aparecendo sempre. Tela verde ao fundo, bom microfone. E faria vídeos curtos para postar no youtube/insta/tik tok sobre curiosidades históricas católicas ou notícias recentes. Por exemplo, o papa tá doente agora não é? Aí faz um vídeo tipo: o papa doente, o que as fontes confiáveis disseram e as consequências desse evento para o futuro.\nSó acho que falar de eventos recentes, o algoritmo das redes joga esses assuntos em alta para as pessoas e com isso dá pra reter uma galera e ir crescendo. Poxa, fazer vídeos curtos de 1 min, 1 min e pouquinho não deve ser impossível. Não tenho noção, mas deve dar.",
+      "dmPrioridades": [
+        "Manutenção das despesas correntes da UL."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Já contribuí, mas atualmente não contribuo.",
+      "dmNecessidade": [
+        "No momento, não tenho nenhuma necessidade financeira a indicar"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": "Acho que poderia ser fixada uma data no mês, tipo, todo dia 10 e automaticamente um aviso ser lançado no grupo: \"Pessoal, geralmente as pessoas recebem todo dia 5, contribuam aí 😎🤙\" \n\nClaro, não isso exatamente, mas acho que essa regularidade de avisar sempre no mesmo dia na mesma hora vai ajudar a lembrar da existência dos donativos.",
+      "comunicados": [
+        "No seu privado, WhatsApp",
+        "E-mail / Newsletter"
+      ],
+      "motivacoes": [
+        "Ampliar meu círculo de relações e conhecer pessoas com interesses afins",
+        "Fortalecer os vínculos de fraternidade com os demais membros"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Particularmente eu gostaria que a UL crescesse cada vez mais. Mas acho que pode ser uma situação como a da cidade de São Paulo. Não adianta só crescer, tem que ser bem planejado. Então, apenas gostaria de contribuir como for possível para a UL alcançar seus objetivos. Se alcançar os objetivos propostos, fico contente.",
+      "favorecer": "Eu estou no grupo de whatsapp da UL. No fim do dia, tem 1000 mensagens lá. Eu não leio tudo sempre. Então talvez se eu recebesse o importante/no que precisam da minha ajuda no meu privado ou por e-mail, facilitaria",
+      "recursoNaoUsado": null
+    },
+    {
+      "id": "claudio-antonio-arantes-pompeu",
+      "name": "Claudio Antonio Arantes Pompeu",
+      "submittedAt": "2026-10-16T00:31:29.428000",
+      "region": "oeste-osasco",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Tenho uma caminhada de formação consistente.",
+      "apoio": [
+        "Retomada ou fortalecimento da minha participação na UL"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Apostolado e evangelização"
+      ],
+      "crescer": "Apostólicos",
+      "acompanhamento": [
+        "Conversas individuais presenciais"
+      ],
+      "skills": {
+        "teologia": 4,
+        "filosofia": 5,
+        "analise": 5,
+        "pesquisa": 5,
+        "oratoria": 4,
+        "cameras": 2,
+        "escuta": 5,
+        "redacao": 2,
+        "persuasiva": 3,
+        "roteiro": 2,
+        "design": 3,
+        "foto": 2,
+        "edicao": 1,
+        "redes": 2,
+        "programacao": 2,
+        "eventos": 3,
+        "financeiro": 3,
+        "projetos": 3,
+        "juridico": 3,
+        "prospeccao": 4,
+        "manual": 3,
+        "transporte": 2,
+        "curadoria": 5
+      },
+      "profissao": "Professor",
+      "disponibilidade": {
+        "Domingo": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ],
+        "Segunda-feira": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ],
+        "Terça-feira": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ],
+        "Quarta-feira": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ],
+        "Quinta-feira": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ],
+        "Sexta-feira": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ],
+        "Sábado": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ]
+      },
+      "compromisso": "Responsabilidade contínua",
+      "ocupacao": "Professor",
+      "responsabilidades": [
+        "Cuidado e educação dos filhos"
+      ],
+      "consideracao": null,
+      "dons": "Trabalho com conhecimentos ⁷",
+      "frentes": [
+        "digital"
+      ],
+      "situacaoFrentes": "Já atuo em uma ou mais frentes e gostaria de ampliar minha participação.",
+      "contribuir": "Produção de conteúdo",
+      "publicos": [
+        "Lideranças institucionais"
+      ],
+      "conteudoSemanal": "Trabalho com linguagem",
+      "dmPrioridades": [
+        "Organização de encontros e atividades apostólicas."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Já contribuí, mas atualmente não contribuo.",
+      "dmNecessidade": [
+        "Aquisição de livros e materiais de estudo"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": "Expor as missões a serem executados.",
+      "comunicados": [
+        "Grupos do WhatsApp"
+      ],
+      "motivacoes": [
+        "Colocar meus dons, conhecimentos e experiências a serviço"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Que o grupo se entenda como um chamado de Deus para gerir a próxima cristandade",
+      "favorecer": "Tendo unidade de pensamentos",
+      "recursoNaoUsado": null
+    },
+    {
+      "id": "gabriel-costa",
+      "name": "Gabriel Costa",
+      "submittedAt": "2026-10-16T08:52:24.826000",
+      "region": "zona-leste",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Prefiro conversar pessoalmente sobre isso.",
+      "apoio": [
+        "Discernimento pessoal e orientação sobre os próximos passos da minha caminhada",
+        "Identificação de maneiras concretas de contribuir para o apostolado",
+        "Formação intelectual e aprofundamento de conhecimentos",
+        "Aprofundamento da vida cristã e espiritual"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Apostolado e evangelização",
+        "Vida espiritual e oração"
+      ],
+      "crescer": "Aspectos espirituais, no sentido de constância na fé e de apostolado",
+      "acompanhamento": [
+        "Materiais e recomendações para estudo individual",
+        "Conversas individuais presenciais",
+        "Orientação por mensagens"
+      ],
+      "skills": {
+        "teologia": 4,
+        "filosofia": 3,
+        "analise": 3,
+        "pesquisa": 3,
+        "oratoria": 3,
+        "cameras": 3,
+        "escuta": 4,
+        "redacao": 2,
+        "persuasiva": 2,
+        "roteiro": 2,
+        "design": 2,
+        "foto": 2,
+        "edicao": 2,
+        "redes": 2,
+        "programacao": 4,
+        "eventos": 1,
+        "financeiro": 3,
+        "projetos": 4,
+        "juridico": 1,
+        "prospeccao": 2,
+        "manual": 5,
+        "transporte": 1,
+        "curadoria": 3
+      },
+      "profissao": "Estagiário de IA e estudante de ciência da computação",
+      "disponibilidade": {
+        "Domingo": [
+          "Tarde",
+          "Noite"
+        ],
+        "Sábado": [
+          "Noite"
+        ]
+      },
+      "compromisso": "Minha disponibilidade varia; prefiro receber demandas conforme possível",
+      "ocupacao": "Estou estudando e trabalhando",
+      "responsabilidades": [
+        "Responsabilidades domésticas"
+      ],
+      "consideracao": "Tenho pouco tempo pois trabalho presencial todos os dias e estudo aos fins de semana. Além disso, tenho tarefas domésticas",
+      "dons": "Sou catequista(conhecimento da doutrina). Estou inserido no ambiente universitário. Disposição em estudar e aprender",
+      "frentes": [
+        "hugo-ricci",
+        "tradicao-acao",
+        "pro-vida"
+      ],
+      "situacaoFrentes": "Ainda não atuo em nenhuma, mas gostaria de começar.",
+      "contribuir": "Participando de formações. A disponibilidade pode ser conversada",
+      "publicos": [
+        "Universitários",
+        "Católicos",
+        "Jovens"
+      ],
+      "conteudoSemanal": "Deixar um grupo a cargo disso. Fazer conteúdo de IA e com pessoas aparecendo também",
+      "dmPrioridades": [
+        "Manutenção das despesas correntes da UL.",
+        "Ações de caridade e voluntariado."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Contribuo regularmente.",
+      "dmNecessidade": [
+        "No momento, não tenho nenhuma necessidade financeira a indicar"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": "Ressaltar semanalmente a importância",
+      "comunicados": [
+        "No seu privado, WhatsApp",
+        "E-mail / Newsletter",
+        "Grupos do WhatsApp",
+        "Canais de WhatsApp"
+      ],
+      "motivacoes": [
+        "Aprofundar minha vida cristã e viver mais coerentemente minhas convicções",
+        "Ampliar meu círculo de relações e conhecer pessoas com interesses afins",
+        "Servir aos outros e contribuir para iniciativas de interesse comum",
+        "Contribuir para a missão e o apostolado da UL"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Eu conseguir me organizar melhor para voltar ao apostolado",
+      "favorecer": "Organizar alguns eventos com mais antecedência",
+      "recursoNaoUsado": "Xadrez, talvez. Conhecimento em IA"
+    },
+    {
+      "id": "guilherme-santos",
+      "name": "Guilherme Santos",
+      "submittedAt": "2026-10-16T08:56:27.669000",
+      "region": "zona-leste",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Tenho formação aprofundada em alguns campos específicos.",
+      "apoio": [
+        "Maior integração e fortalecimento dos vínculos de fraternidade com os membros",
+        "Identificação de maneiras concretas de contribuir para o apostolado",
+        "Retomada ou fortalecimento da minha participação na UL"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Fraternidade e convivência com os demais membros",
+        "Desenvolvimento de dons, talentos e capacidades",
+        "Caridade e serviço aos necessitados",
+        "Apostolado e evangelização",
+        "Vida espiritual e oração"
+      ],
+      "crescer": "Aspectos apostólicos",
+      "acompanhamento": [
+        "Participação em grupos de estudo ou discussão",
+        "Encontros presenciais coletivos"
+      ],
+      "skills": {
+        "teologia": 3,
+        "filosofia": 2,
+        "analise": 3,
+        "pesquisa": 3,
+        "oratoria": 3,
+        "cameras": 2,
+        "escuta": 4,
+        "redacao": 3,
+        "persuasiva": 3,
+        "roteiro": 2,
+        "design": 3,
+        "foto": 2,
+        "edicao": 2,
+        "redes": 2,
+        "programacao": 3,
+        "eventos": 2,
+        "financeiro": 2,
+        "projetos": 3,
+        "juridico": 4,
+        "prospeccao": 2,
+        "manual": 3,
+        "transporte": 3,
+        "curadoria": 4
+      },
+      "profissao": "Analista/Assistente jurídico - cursando Direito, intermediação e concierge de atletas e tenho formação na área de tecnologia.",
+      "disponibilidade": {
+        "Domingo": [
+          "Tarde"
+        ],
+        "Quinta-feira": [
+          "Noite"
+        ],
+        "Sábado": [
+          "Manhã"
+        ]
+      },
+      "compromisso": "Minha disponibilidade varia; prefiro receber demandas conforme possível",
+      "ocupacao": "Estou estudando e trabalhando",
+      "responsabilidades": [
+        "Responsabilidades domésticas",
+        "Matrimônio e vida conjugal"
+      ],
+      "consideracao": null,
+      "dons": "Capacidade de ministrar aulas sobre temas, principalmente os basilares da formação UL. Posso produzir artigos e participar de vídeos, dentro de demanda possível e conforme disponibilidade.",
+      "frentes": [
+        "carlo-acutis",
+        "montfort",
+        "hugo-ricci",
+        "foucauld",
+        "profeta-elias",
+        "pro-vida",
+        "espirito-familia",
+        "operacional"
+      ],
+      "situacaoFrentes": "Já atuo de alguma forma, porém gostaria de mudar como eu participo",
+      "contribuir": "Disponibilizar tempo para formação nas frentes e algum tipo de conteúdo para ela.",
+      "publicos": [
+        "Pessoas em situação de vulnerabilidade",
+        "Empresários e profissionais",
+        "Evangélicos / protestantes",
+        "Sacerdotes / religiosos",
+        "Pessoas sem religião",
+        "Universitários",
+        "Católicos",
+        "Famílias"
+      ],
+      "conteudoSemanal": "Categorizaria a maior gama de temas e as etapas para produção de conteúdo desde a coleta/roteirização até a publicação. Dividiria a carga de trabalho entre os membros, tornando -a mais leve individualmente e forte coletivamente, tornando possível a regularidade.",
+      "dmPrioridades": [
+        "Constituição de uma reserva financeira para necessidades futuras.",
+        "Organização de encontros e atividades apostólicas.",
+        "Aquisição de materiais necessários às atividades.",
+        "Manutenção das despesas correntes da UL."
+      ],
+      "dmPrioridadeExtra": "Acredito que os recursos devem ser direcionados para a consolidação da estrutura jurídica promoção real do apostolado com despesas reais e não caprichos tomando cuidado e diligência na aplicação dos recursos. Promover atividades apostólicos com os recursos de maneira em rede para garantir que os recursos se apliquem a maior número de pessoas e não ao apostolado de anzol e distribuição de livros não essenciais que o próprio apostolando virá adquirir por exemplo quando já estiver engajado.",
+      "dmSituacao": "Contribuo regularmente.",
+      "dmNecessidade": [
+        "No momento, não tenho nenhuma necessidade financeira a indicar"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": "Transparência na aplicação dos recursos e campanhas reais em que os recursos estejam sendo visivelmente aplicados, para diminuir as doações únicas sob demanda e aumentar as doações mensais.",
+      "comunicados": [
+        "Reuniões por chamada de vídeo",
+        "No seu privado, WhatsApp",
+        "Reuniões Presenciais",
+        "Grupos do WhatsApp",
+        "Canais de WhatsApp"
+      ],
+      "motivacoes": [
+        "Aprofundar minha vida cristã e viver mais coerentemente minhas convicções",
+        "Servir aos outros e contribuir para iniciativas de interesse comum",
+        "Assumir responsabilidades e colaborar na condução das iniciativas",
+        "Colocar meus dons, conhecimentos e experiências a serviço",
+        "Contribuir para a missão e o apostolado da UL"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Que a UL enquanto grupo se estabeleça institucionalmente para se manifestar publicamente com sua mensagem e apostolado, consolidando-se e adquirindo maior capacidade de atração e difusão de seus ideais.",
+      "favorecer": "No geral, faz-se necessária a formação interna do Grupo, uma consolidação do “espírito”/“carisma”, estabelecendo diretrizes do que o apóstolo da UL deve ser, como ele deve atuar e o que deve saber.",
+      "recursoNaoUsado": "A própria formação do grupo, a “antiguidade” do mesmo com outros membros, praticamente 10 anos de formação que pode ser colocado a serviço dos membros e dos que se aproximarem."
+    },
+    {
+      "id": "vitor-tavares-chaves",
+      "name": "Vitor Tavares Chaves",
+      "submittedAt": "2026-10-16T09:57:08.812000",
+      "region": "zona-leste",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Tenho uma base, mas desejo aprofundá-la.",
+      "apoio": [
+        "Discernimento pessoal e orientação sobre os próximos passos da minha caminhada",
+        "Identificação de maneiras concretas de contribuir para o apostolado",
+        "Formação intelectual e aprofundamento de conhecimentos",
+        "Retomada ou fortalecimento da minha participação na UL"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Diplomacia e diálogo com diferentes pessoas e instituições",
+        "Desenvolvimento de dons, talentos e capacidades",
+        "Apostolado e evangelização",
+        "Formação intelectual"
+      ],
+      "crescer": "Disciplina pessoal, aplicação da fé nos problemas de nossos dias, apostolado contínuo, direcionamento de carreira (tenho dúvidas em como prosseguir nos próximos passos).",
+      "acompanhamento": [
+        "Materiais e recomendações para estudo individual",
+        "Participação em grupos de estudo ou discussão",
+        "Conversas individuais por chamada de vídeo",
+        "Conversas individuais presenciais",
+        "Orientação por mensagens"
+      ],
+      "skills": {
+        "teologia": 2,
+        "filosofia": 1,
+        "analise": 1,
+        "pesquisa": 2,
+        "oratoria": 3,
+        "cameras": 3,
+        "escuta": 5,
+        "redacao": 2,
+        "persuasiva": 2,
+        "roteiro": 1,
+        "design": 1,
+        "foto": 2,
+        "edicao": 2,
+        "redes": 1,
+        "programacao": 4,
+        "eventos": 1,
+        "financeiro": 2,
+        "projetos": 2,
+        "juridico": 1,
+        "prospeccao": 2,
+        "manual": 4,
+        "transporte": 4,
+        "curadoria": 3
+      },
+      "profissao": "Sou desenvolvedor de software, nos últimos meses da faculdade.",
+      "disponibilidade": {
+        "Segunda-feira": [
+          "Manhã",
+          "Noite"
+        ],
+        "Terça-feira": [
+          "Manhã",
+          "Tarde"
+        ],
+        "Quarta-feira": [
+          "Manhã"
+        ],
+        "Quinta-feira": [
+          "Manhã",
+          "Noite"
+        ],
+        "Sexta-feira": [
+          "Manhã"
+        ],
+        "Sábado": [
+          "Tarde",
+          "Noite"
+        ]
+      },
+      "compromisso": "Compromisso quinzenal",
+      "ocupacao": "Dedico-me aos estudos",
+      "responsabilidades": [
+        "Namoro ou noivado"
+      ],
+      "consideracao": "Acabo de terminar meu período de estágio, e estou no final da faculdade. Tenho mais tempo para atuação neste período. Se Deus me permitir, planejo iniciar uma pós graduação e trabalhar no ano que vem.",
+      "dons": "Tenho conhecimento de línguas (inglês, francês, japonês). Sou capaz de escutar ativamente e criar vínculos de amizade com diversas pessoas, mesmo de opiniões e visões de mundo diversas da minha. Tenho grande vontade de ter uma atuação consistente com apostolado.\n\nSou desenvolvedor de software, e ponho minhas capacidades à disposição da UL.",
+      "frentes": [
+        "carlo-acutis",
+        "tradicao-acao",
+        "profeta-elias"
+      ],
+      "situacaoFrentes": "Ainda não atuo em nenhuma, mas gostaria de começar.",
+      "contribuir": "Com uma presença assídua e a realização frequente das atividades que me forem pedidas. Podem ser aulas de catequese, diálogo com evangélicos e pessoas de outras visões de mundo, contato com pessoas da ala mais tradicional, ou ainda produção de textos e artigos.",
+      "publicos": [
+        "Pessoas de outras tradições religiosas",
+        "Evangélicos / protestantes",
+        "Pessoas sem religião",
+        "Católicos",
+        "Ortodoxos"
+      ],
+      "conteudoSemanal": "Eu produziria um artigo semanalmente",
+      "dmPrioridades": [
+        "Constituição de uma reserva financeira para necessidades futuras.",
+        "Manutenção das despesas correntes da UL."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Ainda não comecei a contribuir.",
+      "dmNecessidade": [
+        "No momento, não tenho nenhuma necessidade financeira a indicar"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": null,
+      "comunicados": [
+        "No seu privado, WhatsApp"
+      ],
+      "motivacoes": [
+        "Aprofundar minha vida cristã e viver mais coerentemente minhas convicções",
+        "Servir aos outros e contribuir para iniciativas de interesse comum",
+        "Colocar meus dons, conhecimentos e experiências a serviço",
+        "Desenvolver capacidades e adquirir novas experiências",
+        "Contribuir para a missão e o apostolado da UL"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Quero um grupo com o qual eu possa contribuir consistentemente",
+      "favorecer": "Me dando atribuições práticas e planejadas",
+      "recursoNaoUsado": "Conhecimentos de línguas e de programação."
+    },
+    {
+      "id": "alvaro-henrique",
+      "name": "Alvaro Henrique",
+      "submittedAt": "2026-10-16T10:57:55.843000",
+      "region": "zona-leste",
+      "vertente": "Católico romano",
+      "distintivo": false,
+      "formacao": "Estou começando.",
+      "apoio": [
+        "Discernimento pessoal e orientação sobre os próximos passos da minha caminhada",
+        "Desenvolvimento dos meus dons, capacidades e potencialidades",
+        "Formação intelectual e aprofundamento de conhecimentos",
+        "Aprofundamento da vida cristã e espiritual"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Vida espiritual e oração",
+        "Formação intelectual"
+      ],
+      "crescer": "Aprofundamento da base intelectual, como por exemplo, compreender os valores, tradição e ensinamentos da Igreja Católica",
+      "acompanhamento": [
+        "Materiais e recomendações para estudo individual",
+        "Orientação por mensagens"
+      ],
+      "skills": {
+        "teologia": 2,
+        "filosofia": 2,
+        "analise": 1,
+        "pesquisa": 1,
+        "oratoria": 3,
+        "cameras": 3,
+        "escuta": 2,
+        "redacao": 3,
+        "persuasiva": 1,
+        "roteiro": 3,
+        "design": 2,
+        "foto": 4,
+        "edicao": 1,
+        "redes": 1,
+        "programacao": 2,
+        "eventos": 1,
+        "financeiro": 2,
+        "projetos": 1,
+        "juridico": 1,
+        "prospeccao": 1,
+        "manual": 4,
+        "transporte": 4,
+        "curadoria": 1
+      },
+      "profissao": "Barbeiro",
+      "disponibilidade": {
+        "Segunda-feira": [
+          "Tarde",
+          "Noite"
+        ]
+      },
+      "compromisso": "Tarefas pontuais",
+      "ocupacao": "Trabalho como profissional autônomo ou liberal",
+      "responsabilidades": [
+        "Cuidado e educação dos filhos",
+        "Matrimônio e vida conjugal"
+      ],
+      "consideracao": null,
+      "dons": "Trabalhos manuais, principalmente",
+      "frentes": [
+        "orientar"
+      ],
+      "situacaoFrentes": "Tenho interesse, mas ainda preciso discernir onde e como contribuir.",
+      "contribuir": "Não tenho uma definição",
+      "publicos": [
+        "Empresários e profissionais",
+        "Católicos"
+      ],
+      "conteudoSemanal": "Poderia contribuir indicando assuntos a serem abordados",
+      "dmPrioridades": [
+        "Não tenho uma opinião formada sobre o assunto."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Ainda não comecei a contribuir.",
+      "dmNecessidade": [
+        "No momento, não tenho nenhuma necessidade financeira a indicar"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": "Uma Newsletter, talvez",
+      "comunicados": [
+        "Grupos do WhatsApp",
+        "Canais de WhatsApp"
+      ],
+      "motivacoes": [
+        "Aprofundar minha vida cristã e viver mais coerentemente minhas convicções",
+        "Servir aos outros e contribuir para iniciativas de interesse comum",
+        "Contribuir para a missão e o apostolado da UL"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Sem opinião formada",
+      "favorecer": "Sem opinião formada",
+      "recursoNaoUsado": null
+    },
+    {
+      "id": "leonardo-zilli",
+      "name": "Leonardo Zilli",
+      "submittedAt": "2026-10-16T12:22:24.777000",
+      "region": "zona-leste",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Tenho uma base, mas desejo aprofundá-la.",
+      "apoio": [
+        "Formação intelectual e aprofundamento de conhecimentos",
+        "Aprofundamento da vida cristã e espiritual"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Diplomacia e diálogo com diferentes pessoas e instituições",
+        "Vida espiritual e oração",
+        "Formação intelectual"
+      ],
+      "crescer": "Intelectualmente e espiritualmente para com o próximo",
+      "acompanhamento": [
+        "Materiais e recomendações para estudo individual",
+        "Participação em grupos de estudo ou discussão"
+      ],
+      "skills": {
+        "teologia": 1,
+        "filosofia": 1,
+        "analise": 2,
+        "pesquisa": 2,
+        "oratoria": 2,
+        "cameras": 2,
+        "escuta": 2,
+        "redacao": 2,
+        "persuasiva": 1,
+        "roteiro": 1,
+        "design": 1,
+        "foto": 1,
+        "edicao": 1,
+        "redes": 1,
+        "programacao": 1,
+        "eventos": 1,
+        "financeiro": 1,
+        "projetos": 1,
+        "juridico": 1,
+        "prospeccao": 1,
+        "manual": 3,
+        "transporte": 2,
+        "curadoria": 2
+      },
+      "profissao": "Cortador",
+      "disponibilidade": {
+        "Domingo": [
+          "Manhã"
+        ]
+      },
+      "compromisso": "Uma ação mensal",
+      "ocupacao": "Trabalho como profissional autônomo ou liberal",
+      "responsabilidades": [
+        "Responsabilidades domésticas"
+      ],
+      "consideracao": null,
+      "dons": "Conteúdo RCR",
+      "frentes": [
+        "carlo-acutis",
+        "espirito-familia"
+      ],
+      "situacaoFrentes": "Já atuo em uma ou mais frentes e desejo continuar.",
+      "contribuir": "Com meu esforço e DM",
+      "publicos": [
+        "Católicos"
+      ],
+      "conteudoSemanal": "Conteúdo sobre família e outras pautas RCR",
+      "dmPrioridades": [
+        "Organização de encontros e atividades apostólicas.",
+        "Manutenção das despesas correntes da UL.",
+        "Produção e divulgação de conteúdo."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Contribuo regularmente.",
+      "dmNecessidade": [
+        "Aquisição de materiais necessários à realização de atividades da UL",
+        "Auxílio com despesas de transporte para atividades da UL",
+        "Aquisição de livros e materiais de estudo"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": "Comprometimento e dedicação ao ideal",
+      "comunicados": [
+        "Reuniões Presenciais",
+        "Grupos do WhatsApp"
+      ],
+      "motivacoes": [
+        "Ampliar meu círculo de relações e conhecer pessoas com interesses afins",
+        "Participar de iniciativas intelectuais, culturais, sociais ou públicas",
+        "Colocar meus dons, conhecimentos e experiências a serviço"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Uma nova cristandade",
+      "favorecer": "Muita oração",
+      "recursoNaoUsado": null
+    },
+    {
+      "id": "renato-campelo",
+      "name": "Renato Campelo",
+      "submittedAt": "2026-10-16T15:57:45.576000",
+      "region": "oeste-osasco",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Estou começando.",
+      "apoio": [
+        "Identificação de maneiras concretas de contribuir para o apostolado",
+        "Desenvolvimento dos meus dons, capacidades e potencialidades",
+        "Formação intelectual e aprofundamento de conhecimentos",
+        "Aprofundamento da vida cristã e espiritual"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Diplomacia e diálogo com diferentes pessoas e instituições",
+        "Fraternidade e convivência com os demais membros",
+        "Desenvolvimento de dons, talentos e capacidades",
+        "Caridade e serviço aos necessitados",
+        "Apostolado e evangelização",
+        "Vida espiritual e oração",
+        "Formação intelectual"
+      ],
+      "crescer": "Aspectos espirituais",
+      "acompanhamento": [
+        "Materiais e recomendações para estudo individual",
+        "Participação em grupos de estudo ou discussão",
+        "Conversas individuais presenciais",
+        "Encontros presenciais coletivos"
+      ],
+      "skills": {
+        "teologia": 3,
+        "filosofia": 2,
+        "analise": 4,
+        "pesquisa": 3,
+        "oratoria": 3,
+        "cameras": 3,
+        "escuta": 3,
+        "redacao": 3,
+        "persuasiva": 3,
+        "roteiro": 2,
+        "design": 1,
+        "foto": 2,
+        "edicao": 2,
+        "redes": 3,
+        "programacao": 1,
+        "eventos": 4,
+        "financeiro": 4,
+        "projetos": 4,
+        "juridico": 4,
+        "prospeccao": 4,
+        "manual": 3,
+        "transporte": 4,
+        "curadoria": 3
+      },
+      "profissao": "Sou Administrador, e exerço a atividade de bancário.",
+      "disponibilidade": {
+        "Domingo": [
+          "Tarde"
+        ],
+        "Segunda-feira": [
+          "Noite"
+        ],
+        "Terça-feira": [
+          "Noite"
+        ],
+        "Quarta-feira": [
+          "Noite"
+        ],
+        "Sexta-feira": [
+          "Noite"
+        ],
+        "Sábado": [
+          "Tarde",
+          "Noite"
+        ]
+      },
+      "compromisso": "Minha disponibilidade varia; prefiro receber demandas conforme possível",
+      "ocupacao": "Trabalho como empregado",
+      "responsabilidades": [
+        "Cuidado dos pais ou de outros familiares",
+        "Cuidado e educação dos filhos",
+        "Responsabilidades domésticas",
+        "Matrimônio e vida conjugal"
+      ],
+      "consideracao": "Tenho atividades de ordem profissional como feiras e congressos que podem ocorrer no decorrer dos dias da semana de forma intermitente.\n\nTenho atividades fixas de catequese às quintas à noite e aos sábados pela manhã.",
+      "dons": "Orientações sobre administração, economia, gestão de negociação, catequese básica.",
+      "frentes": [
+        "carlo-acutis",
+        "montfort",
+        "pro-vida",
+        "espirito-familia",
+        "operacional"
+      ],
+      "situacaoFrentes": "Já atuo em uma ou mais frentes e desejo continuar.",
+      "contribuir": "Atividades diretas e coordenação",
+      "publicos": [
+        "Empresários e profissionais",
+        "Sacerdotes / religiosos",
+        "Católicos",
+        "Famílias"
+      ],
+      "conteudoSemanal": "Produção textual dos roteiros.",
+      "dmPrioridades": [
+        "Constituição de uma reserva financeira para necessidades futuras.",
+        "Organização de encontros e atividades apostólicas.",
+        "Manutenção das despesas correntes da UL."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Contribuo regularmente.",
+      "dmNecessidade": [
+        "No momento, não tenho nenhuma necessidade financeira a indicar"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": "Gestão win-win",
+      "comunicados": [
+        "No seu privado, WhatsApp",
+        "Grupos do WhatsApp"
+      ],
+      "motivacoes": [
+        "Aprofundar minha vida cristã e viver mais coerentemente minhas convicções",
+        "Participar de iniciativas intelectuais, culturais, sociais ou públicas",
+        "Colocar meus dons, conhecimentos e experiências a serviço",
+        "Contribuir para a missão e o apostolado da UL"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Crescer o trabalho de apostolado e fortalecer a organização formal do grupo",
+      "favorecer": "Não sei opinar agora",
+      "recursoNaoUsado": "Sim."
+    },
+    {
+      "id": "igor-oliveira-gomes",
+      "name": "Igor Oliveira gomes",
+      "submittedAt": "2026-10-16T16:31:00.001000",
+      "region": "zona-leste",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Tenho formação aprofundada em alguns campos específicos.",
+      "apoio": [
+        "Discernimento pessoal e orientação sobre os próximos passos da minha caminhada",
+        "Maior integração e fortalecimento dos vínculos de fraternidade com os membros",
+        "Identificação de maneiras concretas de contribuir para o apostolado",
+        "Desenvolvimento dos meus dons, capacidades e potencialidades",
+        "Formação intelectual e aprofundamento de conhecimentos",
+        "Retomada ou fortalecimento da minha participação na UL",
+        "Aprofundamento da vida cristã e espiritual"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Fraternidade e convivência com os demais membros",
+        "Desenvolvimento de dons, talentos e capacidades",
+        "Caridade e serviço aos necessitados",
+        "Apostolado e evangelização",
+        "Vida espiritual e oração",
+        "Formação intelectual"
+      ],
+      "crescer": "Vida espiritual",
+      "acompanhamento": [
+        "Orientação por mensagens"
+      ],
+      "skills": {
+        "teologia": 3,
+        "filosofia": 3,
+        "analise": 3,
+        "pesquisa": 3,
+        "oratoria": 2,
+        "cameras": 3,
+        "escuta": 5,
+        "redacao": 3,
+        "persuasiva": 3,
+        "roteiro": 3,
+        "design": 1,
+        "foto": 1,
+        "edicao": 1,
+        "redes": 1,
+        "programacao": 1,
+        "eventos": 3,
+        "financeiro": 5,
+        "projetos": 5,
+        "juridico": 1,
+        "prospeccao": 1,
+        "manual": 5,
+        "transporte": 5,
+        "curadoria": 5
+      },
+      "profissao": "Arquiteto/ empresário",
+      "disponibilidade": {
+        "Domingo": [
+          "Tarde",
+          "Noite"
+        ],
+        "Segunda-feira": [
+          "Noite"
+        ],
+        "Terça-feira": [
+          "Noite"
+        ],
+        "Quarta-feira": [
+          "Noite"
+        ],
+        "Quinta-feira": [
+          "Noite"
+        ],
+        "Sexta-feira": [
+          "Noite"
+        ],
+        "Sábado": [
+          "Noite"
+        ]
+      },
+      "compromisso": "Minha disponibilidade varia; prefiro receber demandas conforme possível",
+      "ocupacao": "Trabalho como profissional autônomo ou liberal",
+      "responsabilidades": [
+        "Responsabilidades domésticas"
+      ],
+      "consideracao": null,
+      "dons": "Não sei dizer",
+      "frentes": [
+        "orientar"
+      ],
+      "situacaoFrentes": "Já atuo em uma ou mais frentes e gostaria de ampliar minha participação.",
+      "contribuir": "Preciso ser orientado",
+      "publicos": [
+        "Católicos"
+      ],
+      "conteudoSemanal": null,
+      "dmPrioridades": [
+        "Constituição de uma reserva financeira para necessidades futuras.",
+        "Manutenção das despesas correntes da UL.",
+        "Produção e divulgação de conteúdo.",
+        "Ações de caridade e voluntariado."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Já contribuí, mas atualmente não contribuo.",
+      "dmNecessidade": [
+        "No momento, não tenho nenhuma necessidade financeira a indicar"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": null,
+      "comunicados": [
+        "No seu privado, WhatsApp",
+        "Grupos do WhatsApp"
+      ],
+      "motivacoes": [
+        "Aprofundar minha vida cristã e viver mais coerentemente minhas convicções",
+        "Ampliar meu círculo de relações e conhecer pessoas com interesses afins",
+        "Participar de iniciativas intelectuais, culturais, sociais ou públicas",
+        "Servir aos outros e contribuir para iniciativas de interesse comum",
+        "Assumir responsabilidades e colaborar na condução das iniciativas",
+        "Fortalecer os vínculos de fraternidade com os demais membros",
+        "Colocar meus dons, conhecimentos e experiências a serviço",
+        "Desenvolver capacidades e adquirir novas experiências",
+        "Contribuir para a missão e o apostolado da UL"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Vela prosperar no apostolado",
+      "favorecer": "Me indicando como ajudar",
+      "recursoNaoUsado": null
+    },
+    {
+      "id": "guilherme-martins-pereira",
+      "name": "Guilherme Martins Pereira",
+      "submittedAt": "2026-10-16T18:17:45.585000",
+      "region": "zona-leste",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Tenho uma base, mas desejo aprofundá-la.",
+      "apoio": [
+        "Maior integração e fortalecimento dos vínculos de fraternidade com os membros"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Fraternidade e convivência com os demais membros",
+        "Apostolado e evangelização"
+      ],
+      "crescer": "Caridade e humildade.",
+      "acompanhamento": [
+        "Não tenho preferência"
+      ],
+      "skills": {
+        "teologia": 3,
+        "filosofia": 4,
+        "analise": 4,
+        "pesquisa": 4,
+        "oratoria": 5,
+        "cameras": 2,
+        "escuta": 5,
+        "redacao": 3,
+        "persuasiva": 2,
+        "roteiro": 1,
+        "design": 1,
+        "foto": 1,
+        "edicao": 1,
+        "redes": 1,
+        "programacao": 1,
+        "eventos": 1,
+        "financeiro": 1,
+        "projetos": 1,
+        "juridico": 1,
+        "prospeccao": 1,
+        "manual": 3,
+        "transporte": 1,
+        "curadoria": 1
+      },
+      "profissao": "Estudo e cuidado com familiares que necessitam.",
+      "disponibilidade": {
+        "Sábado": [
+          "Tarde"
+        ]
+      },
+      "compromisso": "Minha disponibilidade varia; prefiro receber demandas conforme possível",
+      "ocupacao": "Dedico-me principalmente ao lar ou ao cuidado de familiares",
+      "responsabilidades": [
+        "Cuidado dos pais ou de outros familiares"
+      ],
+      "consideracao": "Cuidado familiar q possuo",
+      "dons": "Escutar e ajudar outros a serem capazes de fazer aquilo que fariam melhor que eu.",
+      "frentes": [
+        "foucauld"
+      ],
+      "situacaoFrentes": "Tenho interesse, mas ainda preciso discernir onde e como contribuir.",
+      "contribuir": "Ajudando meus amigos.",
+      "publicos": [
+        "Todos"
+      ],
+      "conteudoSemanal": "Não sei dizer",
+      "dmPrioridades": [
+        "Não tenho uma opinião formada sobre o assunto."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Contribuo ocasionalmente, sem regularidade definida.",
+      "dmNecessidade": [
+        "No momento, não tenho nenhuma necessidade financeira a indicar"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": "Rezemos por isso, não sei oq elaborar...",
+      "comunicados": [
+        "Grupos do WhatsApp"
+      ],
+      "motivacoes": [
+        "Servir aos outros e contribuir para iniciativas de interesse comum"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Quero o bem de todos e desejo que cada um ame a Deus de seu modo.",
+      "favorecer": "Já fazem o melhor que podem",
+      "recursoNaoUsado": null
+    },
+    {
+      "id": "arthur-cerqueira",
+      "name": "Arthur Cerqueira",
+      "submittedAt": "2026-10-17T14:26:49.677000",
+      "region": "zona-leste",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Tenho formação aprofundada em alguns campos específicos.",
+      "apoio": [
+        "Identificação de maneiras concretas de contribuir para o apostolado",
+        "Desenvolvimento dos meus dons, capacidades e potencialidades",
+        "Retomada ou fortalecimento da minha participação na UL"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Caridade e serviço aos necessitados",
+        "Apostolado e evangelização"
+      ],
+      "crescer": "Aspectos espirituais, apostolado e evangelização dos não cristãos",
+      "acompanhamento": [
+        "Conversas individuais por chamada de vídeo",
+        "Conversas individuais presenciais",
+        "Orientação por mensagens"
+      ],
+      "skills": {
+        "teologia": 4,
+        "filosofia": 3,
+        "analise": 4,
+        "pesquisa": 2,
+        "oratoria": 3,
+        "cameras": 5,
+        "escuta": 5,
+        "redacao": 2,
+        "persuasiva": 2,
+        "roteiro": 5,
+        "design": 3,
+        "foto": 3,
+        "edicao": 3,
+        "redes": 1,
+        "programacao": 1,
+        "eventos": 1,
+        "financeiro": 1,
+        "projetos": 3,
+        "juridico": 2,
+        "prospeccao": 4,
+        "manual": 5,
+        "transporte": 5,
+        "curadoria": 3
+      },
+      "profissao": "Logística",
+      "disponibilidade": {
+        "Domingo": [
+          "Manhã"
+        ],
+        "Quarta-feira": [
+          "Noite"
+        ],
+        "Sábado": [
+          "Manhã",
+          "Tarde"
+        ]
+      },
+      "compromisso": "Responsabilidade contínua",
+      "ocupacao": "Trabalho como empregado",
+      "responsabilidades": [
+        "Cuidado dos pais ou de outros familiares",
+        "Namoro ou noivado"
+      ],
+      "consideracao": "Não me recordo no momento",
+      "dons": "A evangelização dos não cristãos. Veja o exemplo do apostolado no trabalho (batismo e crisma de pessoas que não sabiam), veja o apostolado em Santa Generosa…",
+      "frentes": [
+        "carlo-acutis",
+        "digital",
+        "foucauld"
+      ],
+      "situacaoFrentes": "Já atuo em uma ou mais frentes e desejo continuar.",
+      "contribuir": "Estou a disposição para o apostolado",
+      "publicos": [
+        "Pessoas de outras tradições religiosas",
+        "Pessoas em situação de vulnerabilidade",
+        "Empresários e profissionais",
+        "Sacerdotes / religiosos",
+        "Pessoas sem religião",
+        "Católicos",
+        "Jovens"
+      ],
+      "conteudoSemanal": "Já temos. Precisamos da execução",
+      "dmPrioridades": [
+        "Constituição de uma reserva financeira para necessidades futuras.",
+        "Organização de encontros e atividades apostólicas.",
+        "Aquisição de materiais necessários às atividades.",
+        "Não tenho uma opinião formada sobre o assunto.",
+        "Manutenção das despesas correntes da UL.",
+        "Produção e divulgação de conteúdo.",
+        "Ações de caridade e voluntariado."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Já contribuí, mas atualmente não contribuo.",
+      "dmNecessidade": [
+        "Aquisição de materiais necessários à realização de atividades da UL",
+        "Auxílio com despesas de transporte para atividades da UL"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": "Ter uma proposta mais clara, no sentido das pessoas entenderem de fato o que é o grupo. Dialogar conforme cada grupo ou pessoal entende, saindo do personagem…",
+      "comunicados": [
+        "Reuniões por chamada de vídeo",
+        "Stories e posts no Instagram",
+        "No seu privado, WhatsApp",
+        "Reuniões Presenciais",
+        "E-mail / Newsletter",
+        "Grupos do WhatsApp",
+        "Canais de WhatsApp"
+      ],
+      "motivacoes": [
+        "Servir aos outros e contribuir para iniciativas de interesse comum",
+        "Contribuir para a missão e o apostolado da UL"
+      ],
+      "motivacaoExtra": "Fazer apostolado e não alterar apostolado que já estava dando certo",
+      "expectativas": "O desenvolvimento do que é proposto, mas também uma compreensão maior de quem administra.",
+      "favorecer": "Deixando eu fazer o que estava sendo feito.",
+      "recursoNaoUsado": "Sim, mas precisamos de discernimento"
+    },
+    {
+      "id": "sthefany-rosa-de-novais",
+      "name": "Sthefany Rosa de Novais",
+      "submittedAt": "2026-10-17T16:10:45.847000",
+      "region": "zona-leste",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Estou começando.",
+      "apoio": [
+        "Discernimento pessoal e orientação sobre os próximos passos da minha caminhada",
+        "Desenvolvimento dos meus dons, capacidades e potencialidades",
+        "Formação intelectual e aprofundamento de conhecimentos",
+        "Retomada ou fortalecimento da minha participação na UL",
+        "Aprofundamento da vida cristã e espiritual"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Desenvolvimento de dons, talentos e capacidades",
+        "Caridade e serviço aos necessitados",
+        "Apostolado e evangelização",
+        "Vida espiritual e oração"
+      ],
+      "crescer": "Desenvolvimento pessoal, intelectualmente, espiritualmente",
+      "acompanhamento": [
+        "Orientação por mensagens"
+      ],
+      "skills": {
+        "teologia": 2,
+        "filosofia": 1,
+        "analise": 2,
+        "pesquisa": 1,
+        "oratoria": 1,
+        "cameras": 2,
+        "escuta": 3,
+        "redacao": 1,
+        "persuasiva": 1,
+        "roteiro": 1,
+        "design": 3,
+        "foto": 3,
+        "edicao": 3,
+        "redes": 3,
+        "programacao": 2,
+        "eventos": 1,
+        "financeiro": 1,
+        "projetos": 1,
+        "juridico": 1,
+        "prospeccao": 1,
+        "manual": 2,
+        "transporte": 1,
+        "curadoria": 3
+      },
+      "profissao": "Curso de informática",
+      "disponibilidade": {
+        "Segunda-feira": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ],
+        "Terça-feira": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ],
+        "Quarta-feira": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ],
+        "Quinta-feira": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ],
+        "Sexta-feira": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ],
+        "Sábado": [
+          "Manhã",
+          "Tarde"
+        ]
+      },
+      "compromisso": "Responsabilidade contínua",
+      "ocupacao": "Dedico-me principalmente ao lar ou ao cuidado de familiares",
+      "responsabilidades": [
+        "Cuidado dos pais ou de outros familiares",
+        "Namoro ou noivado"
+      ],
+      "consideracao": null,
+      "dons": "Saber um pouco sobre marketing/design digital, para auxiliar nas produções se conteúdo e redes sociais",
+      "frentes": [
+        "carlo-acutis",
+        "digital",
+        "pro-vida"
+      ],
+      "situacaoFrentes": "Já atuo em uma ou mais frentes e gostaria de ampliar minha participação.",
+      "contribuir": "Nas redes sociais e produção de conteúdo",
+      "publicos": [
+        "Católicos",
+        "Famílias",
+        "Jovens"
+      ],
+      "conteudoSemanal": null,
+      "dmPrioridades": [
+        "Produção e divulgação de conteúdo."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Prefiro tratar desse assunto com o Administrador Apostólico",
+      "dmNecessidade": [],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": null,
+      "comunicados": [
+        "No seu privado, WhatsApp",
+        "Reuniões Presenciais",
+        "Grupos do WhatsApp"
+      ],
+      "motivacoes": [
+        "Aprofundar minha vida cristã e viver mais coerentemente minhas convicções",
+        "Contribuir para a missão e o apostolado da UL"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Evangelizar à todos, e leva-los a luz do evangelho",
+      "favorecer": "No auxílio de melhorar meu trabalho de produção de conteúdo",
+      "recursoNaoUsado": null
+    },
+    {
+      "id": "luiz-felipe-de-melo-rainato",
+      "name": "Luiz Felipe de Melo Rainato",
+      "submittedAt": "2026-10-18T10:57:31.247000",
+      "region": "zona-leste",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Tenho uma base, mas desejo aprofundá-la.",
+      "apoio": [
+        "Desenvolvimento dos meus dons, capacidades e potencialidades",
+        "Aprofundamento da vida cristã e espiritual"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Caridade e serviço aos necessitados",
+        "Vida espiritual e oração"
+      ],
+      "crescer": "Espiritual e desenvolvimento pessoal",
+      "acompanhamento": [
+        "Materiais e recomendações para estudo individual",
+        "Conversas individuais presenciais",
+        "Encontros presenciais coletivos"
+      ],
+      "skills": {
+        "teologia": 1,
+        "filosofia": 2,
+        "analise": 4,
+        "pesquisa": 4,
+        "oratoria": 4,
+        "cameras": 2,
+        "escuta": 5,
+        "redacao": 3,
+        "persuasiva": 2,
+        "roteiro": 2,
+        "design": 1,
+        "foto": 1,
+        "edicao": 1,
+        "redes": 1,
+        "programacao": 1,
+        "eventos": 5,
+        "financeiro": 4,
+        "projetos": 4,
+        "juridico": 5,
+        "prospeccao": 4,
+        "manual": 5,
+        "transporte": 5,
+        "curadoria": 5
+      },
+      "profissao": "Advogado",
+      "disponibilidade": {
+        "Domingo": [
+          "Manhã"
+        ],
+        "Segunda-feira": [
+          "Noite"
+        ],
+        "Terça-feira": [
+          "Noite"
+        ],
+        "Quarta-feira": [
+          "Noite"
+        ],
+        "Quinta-feira": [
+          "Noite"
+        ],
+        "Sexta-feira": [
+          "Noite"
+        ],
+        "Sábado": [
+          "Tarde"
+        ]
+      },
+      "compromisso": "Tarefas pontuais",
+      "ocupacao": "Autônomo e empregado",
+      "responsabilidades": [
+        "Cuidado dos pais ou de outros familiares",
+        "Responsabilidades domésticas"
+      ],
+      "consideracao": null,
+      "dons": "Escuta",
+      "frentes": [
+        "carlo-acutis",
+        "foucauld"
+      ],
+      "situacaoFrentes": "Já atuo em uma ou mais frentes e desejo continuar.",
+      "contribuir": "Dando formação",
+      "publicos": [
+        "Pessoas sem religião",
+        "Católicos"
+      ],
+      "conteudoSemanal": "Selecionaria 5 pessoas com extrema aptidão para desenvolvimento das redes e daria prazos diários para elas, se possível, com incentivo financeiro tb",
+      "dmPrioridades": [
+        "Constituição de uma reserva financeira para necessidades futuras.",
+        "Organização de encontros e atividades apostólicas.",
+        "Aquisição de materiais necessários às atividades.",
+        "Manutenção das despesas correntes da UL.",
+        "Produção e divulgação de conteúdo.",
+        "Ações de caridade e voluntariado."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Contribuo regularmente.",
+      "dmNecessidade": [
+        "No momento, não tenho nenhuma necessidade financeira a indicar"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": "Bom senso",
+      "comunicados": [
+        "Reuniões Presenciais",
+        "Grupos do WhatsApp"
+      ],
+      "motivacoes": [
+        "Aprofundar minha vida cristã e viver mais coerentemente minhas convicções",
+        "Ampliar meu círculo de relações e conhecer pessoas com interesses afins",
+        "Participar de iniciativas intelectuais, culturais, sociais ou públicas",
+        "Servir aos outros e contribuir para iniciativas de interesse comum",
+        "Assumir responsabilidades e colaborar na condução das iniciativas",
+        "Fortalecer os vínculos de fraternidade com os demais membros",
+        "Colocar meus dons, conhecimentos e experiências a serviço",
+        "Desenvolver capacidades e adquirir novas experiências",
+        "Contribuir para a missão e o apostolado da UL"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Crescimento",
+      "favorecer": "Formação e ajuda ao próximo",
+      "recursoNaoUsado": null
+    },
+    {
+      "id": "guilherme-de-almeida-oraggio",
+      "name": "Guilherme de Almeida Oraggio",
+      "submittedAt": "2026-10-21T07:58:27.383000",
+      "region": "zona-leste",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Tenho uma base, mas desejo aprofundá-la.",
+      "apoio": [
+        "Aprofundamento da vida cristã e espiritual"
+      ],
+      "apoioExtra": null,
+      "dimensoes": [
+        "Apostolado e evangelização",
+        "Vida espiritual e oração"
+      ],
+      "crescer": "Crescer no que é e em como fazer apostolado é o essencialnpara o cumprimento de qualquer vocação. Nesse momento, creio que esse crescimento pode se dar sobretudo pelo aprofundamento da vida espiritual e da prática das virtudes.",
+      "acompanhamento": [
+        "Materiais e recomendações para estudo individual"
+      ],
+      "skills": {
+        "teologia": 3,
+        "filosofia": 3,
+        "analise": 4,
+        "pesquisa": 4,
+        "oratoria": 4,
+        "cameras": 4,
+        "escuta": 5,
+        "redacao": 5,
+        "persuasiva": 4,
+        "roteiro": 4,
+        "design": 5,
+        "foto": 3,
+        "edicao": 5,
+        "redes": 4,
+        "programacao": 5,
+        "eventos": 4,
+        "financeiro": 5,
+        "projetos": 4,
+        "juridico": 4,
+        "prospeccao": 5,
+        "manual": 4,
+        "transporte": 5,
+        "curadoria": 4
+      },
+      "profissao": "Especialista em Growth",
+      "disponibilidade": {
+        "Domingo": [
+          "Manhã"
+        ],
+        "Terça-feira": [
+          "Noite"
+        ],
+        "Sexta-feira": [
+          "Noite"
+        ],
+        "Sábado": [
+          "Manhã",
+          "Tarde"
+        ]
+      },
+      "compromisso": "Uma ação mensal",
+      "ocupacao": "Sou empresário ou empreendedor",
+      "responsabilidades": [
+        "Matrimônio e vida conjugal"
+      ],
+      "consideracao": null,
+      "dons": "Acredito já ter entendido o Ideal do grupo o suficiente. No campo apostólico, sempre tive facilidade em trazer novas pessoas ao grupo e acredito ter um bom discernimento de espíritos para compreender as aptidões, capacidades e eventuais problemas dentre os membros.\n\nNuma perspectiva prática, consigo auxiliar com praticamente qualquer coisa no digital: programação, sites, ediçao de videos, imagens, redação de artigos e etc.",
+      "frentes": [
+        "digital",
+        "hugo-ricci",
+        "tradicao-acao",
+        "pro-vida",
+        "operacional"
+      ],
+      "situacaoFrentes": "Já atuo em uma ou mais frentes e desejo continuar.",
+      "contribuir": "Tradição e Ação: elaboração de conteúdos.\n\nPró-vida: atuar diretamente na organização de qualquer iniciativa do grupo, que ainda está embrionário.\n\nFrente digital: tudo que me for entregue. Só não me coloque pra gerir as redes sociais, programar posts e etc porque não consigo garantir a frequência de publicações nos horários corretos.\n\nHugo de São Vitor e Matteo Ricci: tenho a impressão que o grupo está completamente parado, então naturalmente não consigo apontar um aspecto real do grupo pra trabalhar. O tema, no entanto, me interessa.",
+      "publicos": [
+        "Pessoas de outras tradições religiosas",
+        "Pessoas em situação de vulnerabilidade",
+        "Empresários e profissionais",
+        "Evangélicos / protestantes",
+        "Lideranças institucionais",
+        "Sacerdotes / religiosos",
+        "Pessoas sem religião",
+        "Universitários",
+        "Acadêmicos",
+        "Católicos",
+        "Ortodoxos",
+        "Famílias",
+        "Jovens"
+      ],
+      "conteudoSemanal": "Posso auxiliar cada grupo a definir uma linha editorial pra ser seguida e treiná-los no uso das ferramentas e da I.A",
+      "dmPrioridades": [
+        "Constituição de uma reserva financeira para necessidades futuras.",
+        "Organização de encontros e atividades apostólicas.",
+        "Aquisição de materiais necessários às atividades.",
+        "Manutenção das despesas correntes da UL.",
+        "Produção e divulgação de conteúdo.",
+        "Ações de caridade e voluntariado."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Contribuo regularmente.",
+      "dmNecessidade": [
+        "No momento, não tenho nenhuma necessidade financeira a indicar"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": null,
+      "comunicados": [
+        "Grupos do WhatsApp",
+        "Canais de WhatsApp"
+      ],
+      "motivacoes": [
+        "Aprofundar minha vida cristã e viver mais coerentemente minhas convicções",
+        "Servir aos outros e contribuir para iniciativas de interesse comum",
+        "Colocar meus dons, conhecimentos e experiências a serviço"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Não tenho expectativas",
+      "favorecer": "Já favorece. Eu que sou vagabundo.",
+      "recursoNaoUsado": "Sim"
+    },
+    {
+      "id": "marco-antonio-romagnoli",
+      "name": "Marco Antônio Romagnoli",
+      "submittedAt": "2026-10-26T16:01:25.418000",
+      "region": "zona-leste",
+      "vertente": "Católico romano",
+      "distintivo": true,
+      "formacao": "Tenho formação aprofundada em alguns campos específicos.",
+      "apoio": [
+        "Discernimento pessoal e orientação sobre os próximos passos da minha caminhada",
+        "Maior integração e fortalecimento dos vínculos de fraternidade com os membros",
+        "Identificação de maneiras concretas de contribuir para o apostolado",
+        "Desenvolvimento dos meus dons, capacidades e potencialidades"
+      ],
+      "apoioExtra": "Nossa Senhora Servir como escravo de Maria",
+      "dimensoes": [
+        "Desenvolvimento de dons, talentos e capacidades",
+        "Apostolado e evangelização",
+        "Vida espiritual e oração",
+        "Formação intelectual"
+      ],
+      "crescer": "Trabalho, Atividade e Apostolado",
+      "acompanhamento": [
+        "Não tenho preferência"
+      ],
+      "skills": {
+        "teologia": 3,
+        "filosofia": 5,
+        "analise": 4,
+        "pesquisa": 5,
+        "oratoria": 3,
+        "cameras": 2,
+        "escuta": 5,
+        "redacao": 3,
+        "persuasiva": 2,
+        "roteiro": 3,
+        "design": 2,
+        "foto": 2,
+        "edicao": 1,
+        "redes": 1,
+        "programacao": 1,
+        "eventos": 3,
+        "financeiro": 1,
+        "projetos": 3,
+        "juridico": 1,
+        "prospeccao": 4,
+        "manual": 3,
+        "transporte": 1,
+        "curadoria": 2
+      },
+      "profissao": "Filosofia",
+      "disponibilidade": {
+        "Quarta-feira": [
+          "Manhã"
+        ],
+        "Quinta-feira": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ],
+        "Sexta-feira": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ],
+        "Sábado": [
+          "Manhã",
+          "Tarde"
+        ]
+      },
+      "compromisso": "Compromisso semanal",
+      "ocupacao": "Dedico-me aos estudos",
+      "responsabilidades": [
+        "Cuidados com a saúde ou tratamentos"
+      ],
+      "consideracao": null,
+      "dons": "Trabalho Intelectual e verificação de fontes, Palestras, produção audiovisual (Em treinamento)",
+      "frentes": [
+        "carlo-acutis",
+        "montfort",
+        "hugo-ricci"
+      ],
+      "situacaoFrentes": "Já atuo em uma ou mais frentes e gostaria de ampliar minha participação.",
+      "contribuir": "Produção intelectual e espiritual",
+      "publicos": [
+        "Evangélicos / protestantes",
+        "Pessoas sem religião",
+        "Universitários",
+        "Acadêmicos",
+        "Católicos"
+      ],
+      "conteudoSemanal": null,
+      "dmPrioridades": [
+        "Organização de encontros e atividades apostólicas.",
+        "Aquisição de materiais necessários às atividades.",
+        "Produção e divulgação de conteúdo."
+      ],
+      "dmPrioridadeExtra": null,
+      "dmSituacao": "Ainda não comecei a contribuir.",
+      "dmNecessidade": [
+        "No momento, não tenho nenhuma necessidade financeira a indicar"
+      ],
+      "dmNecessidadeExtra": null,
+      "dmFortalecer": null,
+      "comunicados": [
+        "No seu privado, WhatsApp",
+        "Reuniões Presenciais",
+        "Grupos do WhatsApp"
+      ],
+      "motivacoes": [
+        "Participar de iniciativas intelectuais, culturais, sociais ou públicas",
+        "Servir aos outros e contribuir para iniciativas de interesse comum",
+        "Assumir responsabilidades e colaborar na condução das iniciativas",
+        "Contribuir para a missão e o apostolado da UL"
+      ],
+      "motivacaoExtra": null,
+      "expectativas": "Produção de Conteúdo",
+      "favorecer": "Sala em Santa Generosa, Palestras, Eventos culturais",
+      "recursoNaoUsado": null
+    }
+  ]
+}
