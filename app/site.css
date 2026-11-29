@@ -40,6 +40,12 @@
   border-color: var(--line-strong);
 }
 
+@media (max-width: 1180px) {
+  .nav-tab {
+    padding: 0 9px;
+  }
+}
+
 .nav-tab[aria-current="page"] {
   background: var(--ink);
   color: var(--paper);

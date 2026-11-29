@@ -1,16 +1,19 @@
 "use client";
 
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useCallback, useEffect, useMemo } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { ActivityMatrix } from "@/components/ActivityMatrix";
 import { BarList } from "@/components/BarList";
 import { ChoicePanel } from "@/components/ChoicePanel";
+import { Crosstab } from "@/components/Crosstab";
 import { NeedsCross } from "@/components/NeedsCross";
 import { ThemePanel } from "@/components/ThemePanel";
 import { FilterBar } from "@/components/FilterBar";
 import { Heatmap } from "@/components/Heatmap";
 import { PeopleList } from "@/components/PeopleList";
 import { PersonSheet } from "@/components/PersonSheet";
+import { SelfRating } from "@/components/SelfRating";
+import { SupplyDemand } from "@/components/SupplyDemand";
 import { TierGrid } from "@/components/TierGrid";
 import { WeekGrid } from "@/components/WeekGrid";
 import { EMPTY_FILTERS, meta, people, skillById } from "@/lib/dataset";
@@ -58,12 +61,21 @@ export function Dashboard() {
     return () => window.removeEventListener("keydown", onKey);
   }, [filters.pessoa, patch]);
 
+  const [relative, setRelative] = useState(false);
+
   const fronts = countFronts(visible);
   const donativo = countBy(visible, (p) => p.dmSituacao);
+  const regions = meta.regions.map((r) => ({
+    key: r.id,
+    label: r.label,
+    n: visible.filter((p) => p.region === r.id).length,
+  }));
 
   const skillCaption = filters.skill
     ? `Notas 4 ou 5 em ${skillById(filters.skill)?.label ?? filters.skill}.`
-    : "Nota de 1 a 5. Clique numa habilidade para ver quem se deu 4 ou 5.";
+    : relative
+      ? "Cor pela distância da média da própria pessoa: forte é o ponto alto dela, rosado o ponto baixo."
+      : "Nota de 1 a 5. Clique numa habilidade para ver quem se deu 4 ou 5.";
 
   return (
     <div className="page">
@@ -126,14 +138,32 @@ export function Dashboard() {
               <h2 id="heat-title">Notas de habilidade por pessoa</h2>
               <p>{skillCaption}</p>
             </div>
-            <p className="legend">
-              {visible.length} {visible.length === 1 ? "pessoa" : "pessoas"}
-            </p>
+            <div className="heat-mode" role="group" aria-label="Escala das notas">
+              <button
+                type="button"
+                className="chip"
+                data-on={!relative}
+                aria-pressed={!relative}
+                onClick={() => setRelative(false)}
+              >
+                Nota dada
+              </button>
+              <button
+                type="button"
+                className="chip"
+                data-on={relative}
+                aria-pressed={relative}
+                onClick={() => setRelative(true)}
+              >
+                Relativa à pessoa
+              </button>
+            </div>
           </div>
           <Heatmap
             people={visible}
             selectedId={filters.pessoa}
             skillFilter={filters.skill}
+            relative={relative}
             onPerson={(id) =>
               patch({ pessoa: filters.pessoa === id ? null : id })
             }
@@ -186,6 +216,19 @@ export function Dashboard() {
           perfil={filters.perfil}
           onPerfil={(id) => write(toggleFilter(filters, "perfil", id))}
         />
+      </section>
+
+      <section className="panel" aria-labelledby="sd-title">
+        <div className="panel-head">
+          <div>
+            <h2 id="sd-title">Pedidos de apoio contra quem pode atender</h2>
+            <p>
+              Pedidos vêm do recorte; quem pode atender vem da UL inteira, pelas
+              notas e pela formação declarada. Clique numa linha para ver os nomes.
+            </p>
+          </div>
+        </div>
+        <SupplyDemand people={visible} />
       </section>
 
       <div className="trio">
@@ -315,6 +358,25 @@ export function Dashboard() {
         />
       </section>
 
+      <section className="panel" aria-labelledby="sr-title">
+        <div className="panel-head">
+          <div>
+            <h2 id="sr-title">Como cada um se avalia</h2>
+            <p>
+              Média e dispersão das notas que a pessoa se deu. Quem se dá notas
+              altas em tudo não é necessariamente mais forte: é a régua dela.
+            </p>
+          </div>
+        </div>
+        <SelfRating
+          people={visible}
+          selectedId={filters.pessoa}
+          onPerson={(id) =>
+            patch({ pessoa: filters.pessoa === id ? null : id })
+          }
+        />
+      </section>
+
       <div className="pair">
         <section className="panel" aria-labelledby="front-title">
           <div className="panel-head">
@@ -348,6 +410,91 @@ export function Dashboard() {
           />
         </section>
       </div>
+
+      <h2 className="section-title">Públicos, região e dinheiro</h2>
+      <div className="trio">
+        <ChoicePanel
+          id="publicos"
+          title="Com quem dialogam bem"
+          caption="Públicos com quem a pessoa conversa com facilidade."
+          field="publicos"
+          people={visible}
+          filters={filters}
+          onSelect={(key) => write(toggleFilter(filters, "pedido", key))}
+        />
+        <ChoicePanel
+          id="dm-prioridades"
+          title="Onde querem que o donativo vá"
+          caption="Pode marcar mais de uma prioridade."
+          field="dmPrioridades"
+          people={visible}
+          filters={filters}
+          onSelect={(key) => write(toggleFilter(filters, "pedido", key))}
+        />
+        <ChoicePanel
+          id="dm-necessidade"
+          title="Necessidades financeiras próprias"
+          caption="Despesas ligadas à participação na UL."
+          field="dmNecessidade"
+          people={visible}
+          filters={filters}
+          onSelect={(key) => write(toggleFilter(filters, "pedido", key))}
+        />
+      </div>
+      <div className="pair">
+        <section className="panel" aria-labelledby="region-title">
+          <div className="panel-head">
+            <div>
+              <h2 id="region-title">Onde moram</h2>
+              <p>Região declarada. Pesa em encontros presenciais e duplas. Clique para recortar.</p>
+            </div>
+            <p className="legend">de {visible.length}</p>
+          </div>
+          <BarList
+            rows={regions}
+            max={Math.max(1, visible.length)}
+            selected={filters.regiao}
+            onSelect={(key) => write(toggleFilter(filters, "regiao", key))}
+          />
+        </section>
+        <ThemePanel
+          field="profissao"
+          people={visible}
+          selected={filters.tema}
+          onSelect={(key) => write(toggleFilter(filters, "tema", key))}
+        />
+      </div>
+
+      <h2 className="section-title">Dons e formas de contribuir</h2>
+      <div className="pair">
+        <ThemePanel
+          field="dons"
+          people={visible}
+          selected={filters.tema}
+          onSelect={(key) => write(toggleFilter(filters, "tema", key))}
+        />
+        <ThemePanel
+          field="contribuir"
+          people={visible}
+          selected={filters.tema}
+          onSelect={(key) => write(toggleFilter(filters, "tema", key))}
+        />
+      </div>
+
+      <h2 className="section-title">Cruzar duas perguntas quaisquer</h2>
+      <section className="panel" aria-labelledby="xt-title">
+        <div className="panel-head">
+          <div>
+            <h2 id="xt-title">Explorador cruzado</h2>
+            <p>
+              Escolha uma pergunta para as linhas e outra para as colunas. A tabela
+              respeita o recorte acima.
+            </p>
+          </div>
+          <p className="legend">de {visible.length}</p>
+        </div>
+        <Crosstab people={visible} />
+      </section>
 
       <h2 className="section-title">Ideias dos membros</h2>
       <div className="trio">

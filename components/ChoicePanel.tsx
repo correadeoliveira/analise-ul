@@ -4,6 +4,8 @@ import { shortLabel } from "@/lib/labels";
 import { countMulti } from "@/lib/stats";
 import type { Filters, Person } from "@/lib/types";
 
+const NEUTRAL_PREFIXES = ["No momento", "Não tenho", "Todos"];
+
 export function ChoicePanel({
   id,
   title,
@@ -21,11 +23,15 @@ export function ChoicePanel({
   filters: Filters;
   onSelect: (key: string) => void;
 }) {
-  const rows = countMulti(people, (p) => p[field]).map((r) => ({
+  const counted = countMulti(people, (p) => p[field]);
+  const rows = counted.map((r) => ({
     key: choiceKey(field, r.key),
     label: shortLabel(r.label),
     n: r.n,
   }));
+  const gapKeys = counted
+    .filter((r) => NEUTRAL_PREFIXES.some((prefix) => r.key.startsWith(prefix)))
+    .map((r) => choiceKey(field, r.key));
   return (
     <section className="panel" aria-labelledby={`choice-${id}`}>
       <div className="panel-head">
@@ -40,7 +46,7 @@ export function ChoicePanel({
         max={Math.max(1, people.length)}
         selected={filters.pedido}
         onSelect={onSelect}
-        gapKeys={rows.filter((r) => r.label.startsWith("No momento")).map((r) => r.key)}
+        gapKeys={gapKeys}
       />
     </section>
   );

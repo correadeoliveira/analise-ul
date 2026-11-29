@@ -130,8 +130,9 @@ export function ActivityMatrix({
                       strokeWidth={selected ? 2 : relevant ? 1 : 0}
                     >
                       <title>
-                        {front.label}: {skill.label} — {n}{" "}
-                        {n === 1 ? "pessoa" : "pessoas"} com nota 4 ou 5
+                        {`${front.label}: ${skill.label} — ${n} ${
+                          n === 1 ? "pessoa" : "pessoas"
+                        } com nota 4 ou 5`}
                       </title>
                     </rect>
                     {n > 0 ? (

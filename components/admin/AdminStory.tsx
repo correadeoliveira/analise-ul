@@ -5,6 +5,7 @@ import { CircleChart } from "@/components/admin/CircleChart";
 import { DemandFlow } from "@/components/admin/DemandFlow";
 import { Cadence, type Kpi, KpiTable, Raci, Roadmap } from "@/components/admin/Governance";
 import { HubSpoke } from "@/components/admin/HubSpoke";
+import { Advice, Block, Chapter } from "@/components/admin/Layout";
 import { LeaderSeats } from "@/components/admin/LeaderSeats";
 import { MatrixGrid } from "@/components/admin/MatrixGrid";
 import { ModelTabs } from "@/components/admin/ModelTabs";
@@ -57,56 +58,6 @@ const ADM: OrgBox = {
   title: "Administrador Apostólico",
   detail: "orienta a vida espiritual e guarda o carisma",
 };
-
-function Chapter({
-  id,
-  n,
-  kicker,
-  title,
-  lede,
-  children,
-}: {
-  id: string;
-  n: number;
-  kicker: string;
-  title: string;
-  lede: ReactNode;
-  children: ReactNode;
-}) {
-  return (
-    <section id={id} className="adm-chapter" aria-labelledby={`${id}-title`}>
-      <header className="adm-chapter-head">
-        <p className="eyebrow">
-          Capítulo {n} · {kicker}
-        </p>
-        <h2 id={`${id}-title`}>{title}</h2>
-        <p className="adm-lede">{lede}</p>
-      </header>
-      {children}
-    </section>
-  );
-}
-
-function Block({ title, note, children }: { title: string; note?: ReactNode; children: ReactNode }) {
-  return (
-    <div className="adm-block">
-      <div className="adm-block-head">
-        <h3>{title}</h3>
-        {note ? <p>{note}</p> : null}
-      </div>
-      {children}
-    </div>
-  );
-}
-
-function Advice({ label = "Leitura do consultor", children }: { label?: string; children: ReactNode }) {
-  return (
-    <aside className="advice">
-      <p className="advice-k">{label}</p>
-      <div>{children}</div>
-    </aside>
-  );
-}
 
 function ModelPanel({ def, children }: { def: ModelDef; children: ReactNode }) {
   return (
@@ -733,6 +684,12 @@ export function AdminStory() {
           </Link>
           <Link href="/membros" className="cta ghost">
             Conhecer cada membro
+          </Link>
+          <Link href="/conteudo" className="cta ghost">
+            Ver a produção de conteúdo
+          </Link>
+          <Link href="/sustentabilidade" className="cta ghost">
+            Ver a sustentabilidade
           </Link>
           <Link href="/" className="cta ghost">
             Voltar à história

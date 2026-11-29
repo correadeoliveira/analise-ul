@@ -89,6 +89,49 @@ export function weekCounts(people: Person[]) {
   );
 }
 
+export type SelfRating = {
+  person: Person;
+  mean: number;
+  spread: number;
+  high: number;
+  low: number;
+};
+
+function personScores(person: Person): number[] {
+  return Object.values(person.skills).filter((v): v is number => typeof v === "number");
+}
+
+/** Média e desvio-padrão das notas que cada pessoa se deu. */
+export function selfRating(person: Person): SelfRating {
+  const values = personScores(person);
+  const n = Math.max(1, values.length);
+  const mean = values.reduce((s, v) => s + v, 0) / n;
+  const spread = Math.sqrt(values.reduce((s, v) => s + (v - mean) ** 2, 0) / n);
+  return {
+    person,
+    mean,
+    spread,
+    high: values.filter((v) => v >= 4).length,
+    low: values.filter((v) => v <= 2).length,
+  };
+}
+
+export function selfRatings(list: Person[]): SelfRating[] {
+  return list.map(selfRating).sort((a, b) => b.mean - a.mean);
+}
+
+/**
+ * Nota relativa: quanto a nota se afasta da média da própria pessoa, em
+ * desvios-padrão. Compensa quem se avalia sempre alto ou sempre baixo.
+ */
+export function relativeScore(person: Person, skillId: string): number | null {
+  const value = person.skills[skillId];
+  if (typeof value !== "number") return null;
+  const { mean, spread } = selfRating(person);
+  if (spread === 0) return 0;
+  return (value - mean) / spread;
+}
+
 export function figures(people: Person[], total: number) {
   const varia = people.filter((p) =>
     (p.compromisso ?? "").startsWith("Minha disponibilidade varia"),

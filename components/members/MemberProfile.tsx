@@ -1,8 +1,12 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { PersonChip } from "@/components/admin/PersonChip";
 import { allocate, bestFunctions, formatIndex } from "@/lib/allocation";
+import { editorialLines, STAGES, stageLevel, trainingPairs } from "@/lib/content";
 import { frontById, initials, meta, people, regionLabel, sortedPeople } from "@/lib/dataset";
 import { formatMean, shortLabel } from "@/lib/labels";
+import { menteesOf, mentorOf, type Pairing, unpaired } from "@/lib/needs";
+import { revenueRoles } from "@/lib/revenue";
 import { SEGMENTS, segmentOf } from "@/lib/segments";
 import { skillMeans } from "@/lib/stats";
 import { themeLabel, themesOf, type TextField } from "@/lib/themes";
@@ -72,6 +76,124 @@ function Answer({
         </div>
       ) : null}
     </div>
+  );
+}
+
+function pairNote(pair: Pairing): string {
+  const slots = `${pair.shared} ${pair.shared === 1 ? "faixa livre" : "faixas livres"} em comum`;
+  return `${pair.need.label.toLowerCase()} · ${slots}${pair.sameRegion ? " · mesma região" : ""}`;
+}
+
+function Mentoring({ person }: { person: Person }) {
+  const mentor = mentorOf(person);
+  const mentees = menteesOf(person);
+  const waiting = unpaired.some((p) => p.id === person.id);
+  return (
+    <Card title="Acompanhamento">
+      <h3>Pode ser acompanhado por</h3>
+      {mentor ? (
+        <div className="chips">
+          <PersonChip person={mentor.mentor} note={pairNote(mentor)} />
+        </div>
+      ) : (
+        <p className="muted">
+          {waiting
+            ? "Pediu apoio pessoal, mas ainda não há acompanhante com perfil e agenda em comum."
+            : "Não pediu acompanhamento pessoal."}
+        </p>
+      )}
+      <h3>Pode acompanhar</h3>
+      {mentees.length ? (
+        <div className="chips">
+          {mentees.map((pair) => (
+            <PersonChip key={pair.mentee.id} person={pair.mentee} note={pairNote(pair)} />
+          ))}
+        </div>
+      ) : (
+        <p className="muted">Nenhuma dupla sugerida.</p>
+      )}
+      <p className="muted small">
+        Sugestão pelo pedido de apoio, pelas notas e formação de quem acompanha, pela região e
+        pelas faixas livres em comum. Cada acompanhante recebe no máximo três pessoas.
+      </p>
+    </Card>
+  );
+}
+
+function ContentRoles({ person }: { person: Person }) {
+  const stages = STAGES.filter((s) => stageLevel(person, s) >= 4);
+  const lines = editorialLines.filter((l) => l.people.some((p) => p.id === person.id));
+  const learning = trainingPairs.find((t) => t.learner.id === person.id);
+  const teaching = trainingPairs.filter((t) => t.trainer.id === person.id);
+  return (
+    <Card title="Conteúdo">
+      <h3>Etapas da produção com nota 4 ou 5</h3>
+      <Pills items={stages.map((s) => s.label)} />
+      <h3>Linhas editoriais em que entra</h3>
+      {lines.length ? (
+        <div className="pills">
+          {lines.map((l) => {
+            const role = [
+              l.voices.some((p) => p.id === person.id) ? "voz" : null,
+              l.writers.some((p) => p.id === person.id) ? "texto" : null,
+            ]
+              .filter(Boolean)
+              .join(" e ");
+            return (
+              <span key={l.id} className="pill">
+                {l.topic} para {shortLabel(l.publico).toLowerCase()}
+                {role ? ` · ${role}` : ""}
+              </span>
+            );
+          })}
+        </div>
+      ) : (
+        <p className="muted">—</p>
+      )}
+      {learning ? (
+        <>
+          <h3>Pode aprender {skillLabel(learning.skill).toLowerCase()} com</h3>
+          <div className="chips">
+            <PersonChip person={learning.trainer} />
+          </div>
+        </>
+      ) : null}
+      {teaching.length ? (
+        <>
+          <h3>Pode ensinar</h3>
+          <div className="chips">
+            {teaching.map((t) => (
+              <PersonChip key={t.learner.id} person={t.learner} note={skillLabel(t.skill).toLowerCase()} />
+            ))}
+          </div>
+        </>
+      ) : null}
+      <p className="muted small">
+        <Link href="/conteudo">Ver a aba Conteúdo</Link>.
+      </p>
+    </Card>
+  );
+}
+
+function RevenueRoles({ person }: { person: Person }) {
+  const models = revenueRoles(person);
+  return (
+    <Card title="Renda">
+      <h3>Modelos de renda em que já tem o perfil</h3>
+      <Pills items={models.map((m) => m.label)} />
+      <h3>Situação no donativo</h3>
+      <p>{shortLabel(person.dmSituacao)}</p>
+      {person.dmPrioridades.length ? (
+        <>
+          <h3>Para onde quer que o donativo vá</h3>
+          <Pills items={person.dmPrioridades.map((p) => shortLabel(p))} />
+        </>
+      ) : null}
+      <p className="muted small">
+        Perfil pelas notas, pela área profissional e pelos públicos com quem dialoga.{" "}
+        <Link href="/sustentabilidade">Ver a aba Sustentabilidade</Link>.
+      </p>
+    </Card>
   );
 }
 
@@ -214,6 +336,10 @@ export function MemberProfile({ person }: { person: Person }) {
             média.
           </p>
         </Card>
+
+        <Mentoring person={person} />
+        <ContentRoles person={person} />
+        <RevenueRoles person={person} />
 
         <Card title="Necessidades">
           <h3>Onde pede apoio</h3>

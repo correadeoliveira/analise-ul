@@ -172,6 +172,12 @@ function Recommendations() {
         <Link href="/membros" className="cta ghost">
           Conhecer cada membro
         </Link>
+        <Link href="/conteudo" className="cta ghost">
+          Ver como produzir conteúdo
+        </Link>
+        <Link href="/sustentabilidade" className="cta ghost">
+          Ver fontes de renda
+        </Link>
         <Link href="/painel" className="cta ghost">
           Explorar o painel
         </Link>

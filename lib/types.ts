@@ -89,4 +89,5 @@ export type Filters = {
   tema: string | null;
   perfil: string | null;
   pedido: string | null;
+  regiao: string | null;
 };

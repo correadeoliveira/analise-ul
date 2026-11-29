@@ -104,6 +104,20 @@ export function FilterBar({
         </select>
       </label>
       <label>
+        Região
+        <select
+          value={filters.regiao ?? ""}
+          onChange={(e) => onChange({ regiao: e.target.value || null })}
+        >
+          <option value="">Todas</option>
+          {meta.regions.map((r) => (
+            <option key={r.id} value={r.id}>
+              {r.label}
+            </option>
+          ))}
+        </select>
+      </label>
+      <label>
         Frente
         <select
           value={filters.frente ?? ""}

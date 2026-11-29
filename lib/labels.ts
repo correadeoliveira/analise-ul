@@ -44,6 +44,23 @@ const SHORT: Record<string, string> = {
   "Retomada ou fortalecimento da minha participação na UL": "Retomar a participação",
   "Aprofundamento da vida cristã e espiritual": "Vida espiritual",
   "No momento, não identifico uma necessidade específica.": "Sem necessidade agora",
+  "Manutenção das despesas correntes da UL.": "Despesas correntes",
+  "Organização de encontros e atividades apostólicas.": "Encontros e atividades",
+  "Produção e divulgação de conteúdo.": "Produção de conteúdo",
+  "Constituição de uma reserva financeira para necessidades futuras.": "Reserva financeira",
+  "Aquisição de materiais necessários às atividades.": "Materiais das atividades",
+  "Ações de caridade e voluntariado.": "Caridade e voluntariado",
+  "Não tenho uma opinião formada sobre o assunto.": "Sem opinião formada",
+  "No momento, não tenho nenhuma necessidade financeira a indicar":
+    "Nenhuma necessidade agora",
+  "Aquisição de livros e materiais de estudo": "Livros e materiais de estudo",
+  "Auxílio com despesas de transporte para atividades da UL": "Transporte",
+  "Aquisição de materiais necessários à realização de atividades da UL":
+    "Materiais das atividades",
+  "Despesas para participação em eventos e atividades apostólicas":
+    "Participar de eventos",
+  "Pessoas de outras tradições religiosas": "Outras tradições religiosas",
+  "Pessoas em situação de vulnerabilidade": "Em vulnerabilidade",
   Domingo: "Dom",
   "Segunda-feira": "Seg",
   "Terça-feira": "Ter",

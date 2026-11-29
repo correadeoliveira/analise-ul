@@ -1,5 +1,5 @@
 {
-  "note": "Codificação qualitativa das respostas abertas. Cada resposta recebe de 1 a 3 temas de uma lista fechada por pergunta. Respostas negativas (\"não\", \"por enquanto não\") ficam sem tema. Revisável pela coordenação.",
+  "note": "Codificação qualitativa das respostas abertas. Cada resposta recebe de 1 a 3 temas de uma lista fechada por pergunta. Respostas negativas (\"não\", \"por enquanto não\") ficam sem tema. Profissão, dons e forma de contribuir seguem o mesmo método. Revisável pela coordenação.",
   "fields": [
     {
       "id": "expectativas",
@@ -90,6 +90,58 @@
         { "id": "xadrez", "label": "Xadrez" },
         { "id": "nao-especificado", "label": "Disse que sim, sem detalhar", "neutral": true }
       ]
+    },
+    {
+      "id": "profissao",
+      "label": "Área profissional",
+      "question": "Qual é sua profissão, curso ou principal ocupação atualmente?",
+      "themes": [
+        { "id": "tecnologia", "label": "Tecnologia e dados" },
+        { "id": "estudante", "label": "Estudante" },
+        { "id": "educacao", "label": "Educação e pesquisa" },
+        { "id": "comunicacao", "label": "Comunicação e marketing" },
+        { "id": "negocios", "label": "Negócios, gestão e finanças" },
+        { "id": "juridico", "label": "Jurídico" },
+        { "id": "engenharia", "label": "Engenharia e arquitetura" },
+        { "id": "operacoes", "label": "Operações e logística" },
+        { "id": "oficios", "label": "Ofícios e trabalho manual" },
+        { "id": "cuidado", "label": "Cuidado de familiares" }
+      ]
+    },
+    {
+      "id": "dons",
+      "label": "Dons que oferece",
+      "question": "Quais são os principais dons ou aptidões que o senhor acredita poder colocar a serviço da União e Libertação?",
+      "themes": [
+        { "id": "ensinar", "label": "Ensinar e formar" },
+        { "id": "comunicar", "label": "Escrever e falar" },
+        { "id": "trazer", "label": "Evangelizar e trazer pessoas" },
+        { "id": "escutar", "label": "Escuta e acolhimento" },
+        { "id": "executar", "label": "Mãos e execução" },
+        { "id": "conduzir", "label": "Conduzir e organizar" },
+        { "id": "digital", "label": "Digital e tecnologia" },
+        { "id": "intelectual", "label": "Trabalho intelectual" },
+        { "id": "linguas", "label": "Línguas" },
+        { "id": "logistica", "label": "Transporte e apoio pontual" },
+        { "id": "nao-sabe", "label": "Não sabe dizer", "neutral": true }
+      ]
+    },
+    {
+      "id": "contribuir",
+      "label": "Como quer contribuir",
+      "question": "De qual maneira você gostaria de contribuir concretamente nas frentes de sua preferência?",
+      "themes": [
+        { "id": "conteudo", "label": "Produzir conteúdo" },
+        { "id": "formar", "label": "Dar formação e aulas" },
+        { "id": "coordenacao", "label": "Executar e coordenar atividades" },
+        { "id": "disponivel", "label": "No que o grupo precisar" },
+        { "id": "dialogo", "label": "Diálogo e evangelização" },
+        { "id": "oracao", "label": "Oração e apoio espiritual" },
+        { "id": "participar", "label": "Participar das formações" },
+        { "id": "logistica", "label": "Logística e empréstimos" },
+        { "id": "donativo", "label": "Esforço e donativo" },
+        { "id": "sem-definicao", "label": "Ainda sem definição", "neutral": true }
+      ]
     }
   ],
   "coding": {
@@ -98,16 +150,21 @@
       "favorecer": ["sem-opiniao"],
       "crescer": ["formacao"],
       "dmFortalecer": ["transparencia", "pertencimento"],
-      "conteudoSemanal": ["pauta"]
+      "conteudoSemanal": ["pauta"],
+      "profissao": ["tecnologia"],
+      "dons": ["executar", "conduzir"],
+      "contribuir": ["sem-definicao"]
     },
     "renan-ghelfi": {
       "favorecer": ["comunicacao"],
-      "crescer": ["pessoal"]
+      "crescer": ["pessoal"],
+      "contribuir": ["disponivel"]
     },
     "jhonata-volpato": {
       "crescer": ["espiritual", "formacao", "pessoal"],
       "dmFortalecer": ["transparencia", "consciencia"],
-      "conteudoSemanal": ["equipes"]
+      "conteudoSemanal": ["equipes"],
+      "profissao": ["estudante"]
     },
     "etore-cagno": {
       "crescer": ["virtudes", "pessoal"]
@@ -118,19 +175,27 @@
       "crescer": ["espiritual", "virtudes"],
       "dmFortalecer": ["consciencia", "acoes-visiveis"],
       "conteudoSemanal": ["encontros"],
-      "recursoNaoUsado": ["ensino"]
+      "recursoNaoUsado": ["ensino"],
+      "profissao": ["comunicacao", "educacao"],
+      "dons": ["trazer", "conduzir"],
+      "contribuir": ["coordenacao"]
     },
     "victor-alberti-de-carvalho": {
       "expectativas": ["crescimento"],
       "favorecer": ["proximidade"],
       "crescer": ["formacao", "espiritual"],
-      "conteudoSemanal": ["capacitacao"]
+      "conteudoSemanal": ["capacitacao"],
+      "dons": ["comunicar"],
+      "contribuir": ["conteudo"]
     },
     "richard-silva": {
       "expectativas": ["conteudo", "espiritual"],
       "favorecer": ["vida-espiritual"],
       "crescer": ["espiritual"],
-      "conteudoSemanal": ["oferece"]
+      "conteudoSemanal": ["oferece"],
+      "profissao": ["operacoes"],
+      "dons": ["executar"],
+      "contribuir": ["oracao"]
     },
     "caio-colosso": {
       "expectativas": ["crescimento"],
@@ -138,21 +203,30 @@
       "crescer": ["apostolado"],
       "dmFortalecer": ["acoes-visiveis"],
       "conteudoSemanal": ["pauta"],
-      "recursoNaoUsado": ["tecnologia"]
+      "recursoNaoUsado": ["tecnologia"],
+      "profissao": ["comunicacao", "tecnologia", "educacao"],
+      "dons": ["trazer"],
+      "contribuir": ["disponivel"]
     },
     "joao-leonardo-fainberg": {
       "expectativas": ["crescimento", "institucional", "contribuir"],
       "favorecer": ["comunicacao"],
       "crescer": ["espiritual"],
       "dmFortalecer": ["lembrete"],
-      "conteudoSemanal": ["formatos"]
+      "conteudoSemanal": ["formatos"],
+      "profissao": ["estudante", "engenharia", "oficios"],
+      "dons": ["logistica", "linguas"],
+      "contribuir": ["logistica"]
     },
     "claudio-antonio-arantes-pompeu": {
       "expectativas": ["missao"],
       "favorecer": ["unidade"],
       "crescer": ["apostolado"],
       "dmFortalecer": ["acoes-visiveis"],
-      "conteudoSemanal": ["oferece"]
+      "conteudoSemanal": ["oferece"],
+      "profissao": ["educacao"],
+      "dons": ["intelectual"],
+      "contribuir": ["conteudo"]
     },
     "gabriel-costa": {
       "expectativas": ["contribuir"],
@@ -160,7 +234,10 @@
       "crescer": ["espiritual", "apostolado"],
       "dmFortalecer": ["lembrete"],
       "conteudoSemanal": ["equipes", "formatos"],
-      "recursoNaoUsado": ["tecnologia", "xadrez"]
+      "recursoNaoUsado": ["tecnologia", "xadrez"],
+      "profissao": ["tecnologia", "estudante"],
+      "dons": ["ensinar", "intelectual"],
+      "contribuir": ["participar"]
     },
     "guilherme-santos": {
       "expectativas": ["institucional"],
@@ -168,28 +245,40 @@
       "crescer": ["apostolado"],
       "dmFortalecer": ["transparencia", "acoes-visiveis"],
       "conteudoSemanal": ["pauta", "equipes"],
-      "recursoNaoUsado": ["experiencia"]
+      "recursoNaoUsado": ["experiencia"],
+      "profissao": ["juridico", "estudante", "tecnologia"],
+      "dons": ["ensinar", "comunicar"],
+      "contribuir": ["formar", "conteudo"]
     },
     "vitor-tavares-chaves": {
       "expectativas": ["contribuir"],
       "favorecer": ["tarefas", "planejamento"],
       "crescer": ["virtudes", "apostolado", "pessoal"],
       "conteudoSemanal": ["oferece"],
-      "recursoNaoUsado": ["linguas", "tecnologia"]
+      "recursoNaoUsado": ["linguas", "tecnologia"],
+      "profissao": ["tecnologia", "estudante"],
+      "dons": ["linguas", "escutar", "digital"],
+      "contribuir": ["formar", "dialogo", "conteudo"]
     },
     "alvaro-henrique": {
       "expectativas": ["sem-expectativa"],
       "favorecer": ["sem-opiniao"],
       "crescer": ["formacao"],
       "dmFortalecer": ["lembrete"],
-      "conteudoSemanal": ["pauta"]
+      "conteudoSemanal": ["pauta"],
+      "profissao": ["oficios"],
+      "dons": ["executar"],
+      "contribuir": ["sem-definicao"]
     },
     "leonardo-zilli": {
       "expectativas": ["missao"],
       "favorecer": ["vida-espiritual"],
       "crescer": ["formacao", "espiritual"],
       "dmFortalecer": ["compromisso"],
-      "conteudoSemanal": ["pauta"]
+      "conteudoSemanal": ["pauta"],
+      "profissao": ["oficios"],
+      "dons": ["intelectual"],
+      "contribuir": ["donativo"]
     },
     "renato-campelo": {
       "expectativas": ["crescimento", "institucional"],
@@ -197,19 +286,28 @@
       "crescer": ["espiritual"],
       "dmFortalecer": ["sem-proposta"],
       "conteudoSemanal": ["oferece"],
-      "recursoNaoUsado": ["nao-especificado"]
+      "recursoNaoUsado": ["nao-especificado"],
+      "profissao": ["negocios"],
+      "dons": ["conduzir", "ensinar"],
+      "contribuir": ["coordenacao"]
     },
     "igor-oliveira-gomes": {
       "expectativas": ["crescimento"],
       "favorecer": ["tarefas"],
-      "crescer": ["espiritual"]
+      "crescer": ["espiritual"],
+      "profissao": ["engenharia", "negocios"],
+      "dons": ["nao-sabe"],
+      "contribuir": ["sem-definicao"]
     },
     "guilherme-martins-pereira": {
       "expectativas": ["espiritual"],
       "favorecer": ["satisfeito"],
       "crescer": ["virtudes"],
       "dmFortalecer": ["sem-proposta"],
-      "conteudoSemanal": ["sem-ideia"]
+      "conteudoSemanal": ["sem-ideia"],
+      "profissao": ["estudante", "cuidado"],
+      "dons": ["escutar"],
+      "contribuir": ["disponivel"]
     },
     "arthur-cerqueira": {
       "expectativas": ["institucional"],
@@ -217,31 +315,46 @@
       "crescer": ["espiritual", "apostolado"],
       "dmFortalecer": ["consciencia"],
       "conteudoSemanal": ["execucao"],
-      "recursoNaoUsado": ["nao-especificado"]
+      "recursoNaoUsado": ["nao-especificado"],
+      "profissao": ["operacoes"],
+      "dons": ["trazer"],
+      "contribuir": ["disponivel"]
     },
     "sthefany-rosa-de-novais": {
       "expectativas": ["missao"],
       "favorecer": ["apoio-conteudo"],
-      "crescer": ["pessoal", "formacao", "espiritual"]
+      "crescer": ["pessoal", "formacao", "espiritual"],
+      "profissao": ["estudante", "tecnologia"],
+      "dons": ["digital"],
+      "contribuir": ["conteudo"]
     },
     "luiz-felipe-de-melo-rainato": {
       "expectativas": ["crescimento"],
       "favorecer": ["formacao", "caridade"],
       "crescer": ["espiritual", "pessoal"],
       "dmFortalecer": ["sem-proposta"],
-      "conteudoSemanal": ["equipes"]
+      "conteudoSemanal": ["equipes"],
+      "profissao": ["juridico"],
+      "dons": ["escutar"],
+      "contribuir": ["formar"]
     },
     "guilherme-de-almeida-oraggio": {
       "expectativas": ["sem-expectativa"],
       "favorecer": ["satisfeito"],
       "crescer": ["espiritual", "virtudes", "apostolado"],
       "conteudoSemanal": ["capacitacao", "pauta"],
-      "recursoNaoUsado": ["nao-especificado"]
+      "recursoNaoUsado": ["nao-especificado"],
+      "profissao": ["comunicacao", "negocios"],
+      "dons": ["trazer", "digital", "conduzir"],
+      "contribuir": ["conteudo", "coordenacao"]
     },
     "marco-antonio-romagnoli": {
       "expectativas": ["conteudo"],
       "favorecer": ["espaco-eventos"],
-      "crescer": ["pessoal", "apostolado"]
+      "crescer": ["pessoal", "apostolado"],
+      "profissao": ["estudante"],
+      "dons": ["intelectual", "comunicar", "digital"],
+      "contribuir": ["conteudo", "oracao"]
     }
   }
 }

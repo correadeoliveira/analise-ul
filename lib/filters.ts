@@ -26,6 +26,7 @@ export function filtersFromSearch(params: URLSearchParams): Filters {
     tema: get("tema"),
     perfil: get("perfil"),
     pedido: get("pedido"),
+    regiao: get("regiao"),
   };
 }
 
@@ -74,6 +75,7 @@ export function applyFilters(people: Person[], f: Filters): Person[] {
     if (f.tema && !hasTheme(p, f.tema)) return false;
     if (f.perfil && segmentOf(p) !== f.perfil) return false;
     if (f.pedido && !hasChoice(p, f.pedido)) return false;
+    if (f.regiao && p.region !== f.regiao) return false;
     return true;
   });
 }
@@ -85,6 +87,9 @@ export const CHOICE_FIELDS = [
   "comunicados",
   "responsabilidades",
   "dimensoes",
+  "publicos",
+  "dmPrioridades",
+  "dmNecessidade",
 ] as const;
 
 export type ChoiceField = (typeof CHOICE_FIELDS)[number];

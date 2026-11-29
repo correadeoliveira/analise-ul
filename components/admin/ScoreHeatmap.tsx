@@ -7,7 +7,17 @@ function mean(row: ScoreRow, criteria: Criterion[]): number {
   return criteria.reduce((s, c) => s + (row.scores[c.id]?.[0] ?? 0), 0) / criteria.length;
 }
 
-export function ScoreHeatmap({ rows, criteria }: { rows: ScoreRow[]; criteria: Criterion[] }) {
+export function ScoreHeatmap({
+  rows,
+  criteria,
+  rowLabel = "Opção",
+  note = "Notas de 1 a 5 dadas pela consultoria a partir dos dados do Formularium. Clique numa célula para ver a justificativa.",
+}: {
+  rows: ScoreRow[];
+  criteria: Criterion[];
+  rowLabel?: string;
+  note?: string;
+}) {
   const [pick, setPick] = useState<{ row: string; crit: string }>({
     row: rows.find((r) => r.recommended)?.id ?? rows[0].id,
     crit: criteria[0].id,
@@ -22,7 +32,7 @@ export function ScoreHeatmap({ rows, criteria }: { rows: ScoreRow[]; criteria: C
         <table className="score-table">
           <thead>
             <tr>
-              <th scope="col">Opção</th>
+              <th scope="col">{rowLabel}</th>
               {criteria.map((c) => (
                 <th key={c.id} scope="col" title={c.detail}>
                   {c.label}
@@ -75,10 +85,7 @@ export function ScoreHeatmap({ rows, criteria }: { rows: ScoreRow[]; criteria: C
           </>
         ) : null}
       </p>
-      <p className="diagram-key">
-        Notas de 1 a 5 dadas pela consultoria a partir dos dados do Formularium. Clique numa
-        célula para ver a justificativa.
-      </p>
+      <p className="diagram-key">{note}</p>
     </div>
   );
 }

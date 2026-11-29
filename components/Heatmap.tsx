@@ -1,6 +1,6 @@
 import { initials, meta, sortedPeople } from "@/lib/dataset";
 import { skillShort } from "@/lib/labels";
-import { skillMeans } from "@/lib/stats";
+import { relativeScore, skillMeans } from "@/lib/stats";
 import type { Person } from "@/lib/types";
 
 function fill(score: number | null): string {
@@ -10,18 +10,34 @@ function fill(score: number | null): string {
   return "#0E6B5C";
 }
 
+/** Desvios-padrão em relação à média da própria pessoa. */
+function fillRelative(z: number | null): string {
+  if (z == null) return "transparent";
+  if (z >= 1) return "#0E6B5C";
+  if (z >= 0.3) return "#7AA39A";
+  if (z > -0.3) return "#D3E0DC";
+  return "#EADBD6";
+}
+
+function signed(z: number): string {
+  const text = Math.abs(z).toFixed(1).replace(".", ",");
+  return z >= 0 ? `+${text}` : `−${text}`;
+}
+
 export function Heatmap({
   people,
   selectedId,
   skillFilter,
   onPerson,
   onSkill,
+  relative = false,
 }: {
   people: Person[];
   selectedId: string | null;
   skillFilter: string | null;
   onPerson: (id: string) => void;
   onSkill: (id: string) => void;
+  relative?: boolean;
 }) {
   const rows = sortedPeople(people);
   const skills = meta.skills;
@@ -140,6 +156,7 @@ export function Heatmap({
               </text>
               {skills.map((skill, i) => {
                 const score = person.skills[skill.id];
+                const z = relative ? relativeScore(person, skill.id) : null;
                 const x = labelW + i * colW;
                 return (
                   <rect
@@ -149,12 +166,14 @@ export function Heatmap({
                     y={y + 2}
                     width={colW - 3}
                     height={rowH - 4}
-                    fill={fill(score)}
+                    fill={relative ? fillRelative(z) : fill(score)}
                     onClick={() => onPerson(person.id)}
                     style={{ cursor: "pointer" }}
                   >
                     <title>
-                      {person.name}: {skill.label} {score ?? "—"}
+                      {`${person.name}: ${skill.label} ${score ?? "—"}${
+                        z != null ? ` (${signed(z)} desvio da própria média)` : ""
+                      }`}
                     </title>
                   </rect>
                 );

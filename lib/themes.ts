@@ -17,7 +17,10 @@ export type TextField =
   | "crescer"
   | "dmFortalecer"
   | "conteudoSemanal"
-  | "recursoNaoUsado";
+  | "recursoNaoUsado"
+  | "profissao"
+  | "dons"
+  | "contribuir";
 
 type Coding = Record<string, Partial<Record<TextField, string[]>>>;
 
