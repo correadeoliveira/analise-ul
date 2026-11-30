@@ -2,10 +2,13 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { PersonChip } from "@/components/admin/PersonChip";
 import { allocate, bestFunctions, formatIndex } from "@/lib/allocation";
+import { memberClusterOf } from "@/lib/cluster";
 import { editorialLines, STAGES, stageLevel, trainingPairs } from "@/lib/content";
 import { frontById, initials, meta, people, regionLabel, sortedPeople } from "@/lib/dataset";
 import { formatMean, shortLabel } from "@/lib/labels";
+import { DEFAULT_GAIN, effectiveNota, formatNota, mentorRoles } from "@/lib/mentoring";
 import { menteesOf, mentorOf, type Pairing, unpaired } from "@/lib/needs";
+import { profileOf } from "@/lib/preferences";
 import { revenueRoles } from "@/lib/revenue";
 import { SEGMENTS, segmentOf } from "@/lib/segments";
 import { skillMeans } from "@/lib/stats";
@@ -115,6 +118,59 @@ function Mentoring({ person }: { person: Person }) {
       <p className="muted small">
         Sugestão pelo pedido de apoio, pelas notas e formação de quem acompanha, pela região e
         pelas faixas livres em comum. Cada acompanhante recebe no máximo três pessoas.
+      </p>
+    </Card>
+  );
+}
+
+function Preferences({ person }: { person: Person }) {
+  const profile = profileOf(person);
+  const cluster = memberClusterOf(person);
+  const { mentora, aprende } = mentorRoles(person);
+  const list = (cat: keyof typeof profile.byCategory) =>
+    profile.byCategory[cat].map((x) => x.skill.label);
+  return (
+    <Card title="Preferências e mentoria">
+      {profile.optOut ? (
+        <p className="muted">Declarou que não pretende assumir uma frente neste momento.</p>
+      ) : null}
+      <h3>Preferidas: quer e tem nota 4 ou 5</h3>
+      <Pills items={list("preferida")} />
+      <h3>Quer desenvolver</h3>
+      <Pills items={list("desenvolver")} />
+      <h3>Latentes: nota alta sem ter marcado a frente</h3>
+      <Pills items={list("latente")} />
+      <h3>Preteridas: não marcou a frente e tem nota 1 ou 2</h3>
+      <Pills items={list("preterida")} />
+      <h3>Perfil</h3>
+      <p>{cluster ? `${cluster.label} · ${cluster.tempoLabel}` : "—"}</p>
+      {mentora.length ? (
+        <>
+          <h3>Pode mentorar</h3>
+          <div className="chips">
+            {mentora.map((p) => (
+              <PersonChip key={`${p.skill.id}-${p.mentee.id}`} person={p.mentee} note={p.skill.label.toLowerCase()} />
+            ))}
+          </div>
+        </>
+      ) : null}
+      {aprende.length ? (
+        <>
+          <h3>Pode ser mentorado</h3>
+          <div className="chips">
+            {aprende.map((p) => (
+              <PersonChip
+                key={p.skill.id}
+                person={p.mentor}
+                note={`${p.skill.label.toLowerCase()} · nota ${p.notaBase} → ${formatNota(effectiveNota(p, DEFAULT_GAIN))}`}
+              />
+            ))}
+          </div>
+        </>
+      ) : null}
+      <p className="muted small">
+        Preferência cruza as frentes marcadas com as notas. Mentoria com ganho padrão de +
+        {DEFAULT_GAIN} ponto. <Link href="/alocacao">Ver na aba Alocação</Link>.
       </p>
     </Card>
   );
@@ -337,6 +393,7 @@ export function MemberProfile({ person }: { person: Person }) {
           </p>
         </Card>
 
+        <Preferences person={person} />
         <Mentoring person={person} />
         <ContentRoles person={person} />
         <RevenueRoles person={person} />

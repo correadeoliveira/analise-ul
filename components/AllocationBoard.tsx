@@ -2,6 +2,9 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import { ClusterView } from "@/components/allocation/ClusterView";
+import { MentoringView } from "@/components/allocation/MentoringView";
+import { PreferenceMatrix } from "@/components/allocation/PreferenceMatrix";
 import {
   allocate,
   bestFunctions,
@@ -16,11 +19,38 @@ import {
   type FunctionAllocation,
   type Weights,
 } from "@/lib/allocation";
+import { DEFAULT_MEMBER_K } from "@/lib/cluster";
 import { frontById, initials, meta, people, sortedPeople } from "@/lib/dataset";
 import { frontShort } from "@/lib/labels";
+import {
+  buildMentoring,
+  DEFAULT_GAIN,
+  formatNota,
+  MAX_GAIN,
+  MENTOR_CAP,
+} from "@/lib/mentoring";
 import { segmentLabel, segmentOf } from "@/lib/segments";
 
 const TONE: Record<Coverage, string> = { coberta: "good", fragil: "warn", lacuna: "bad" };
+
+type View = "funcao" | "pessoa" | "preferencias" | "clusters" | "mentoria";
+
+const VIEWS: { id: View; label: string }[] = [
+  { id: "funcao", label: "Por função" },
+  { id: "pessoa", label: "Por pessoa" },
+  { id: "preferencias", label: "Preferências" },
+  { id: "clusters", label: "Clusters" },
+  { id: "mentoria", label: "Mentoria" },
+];
+
+function Delta({ value }: { value: number }) {
+  if (!value) return null;
+  return (
+    <sup className="delta" title="Diferença com a mentoria ligada">
+      {value > 0 ? `+${value}` : value}
+    </sup>
+  );
+}
 
 const SLIDERS: { key: keyof Weights; label: string; hint: string }[] = [
   { key: "nota", label: "Nota na função", hint: "A nota de 1 a 5 que a pessoa se deu." },
@@ -38,11 +68,21 @@ function skillLabel(id: string) {
 
 export function AllocationBoard() {
   const [weights, setWeights] = useState<Weights>(DEFAULT_WEIGHTS);
-  const [view, setView] = useState<"funcao" | "pessoa">("funcao");
-  const allocation = useMemo(() => allocate(weights), [weights]);
+  const [view, setView] = useState<View>("funcao");
+  const [comMentoria, setComMentoria] = useState(false);
+  const [gain, setGain] = useState(DEFAULT_GAIN);
+  const [k, setK] = useState(DEFAULT_MEMBER_K);
+  const mentoring = useMemo(() => buildMentoring(gain), [gain]);
+  const base = useMemo(() => allocate(weights), [weights]);
+  const mentored = useMemo(() => allocate(weights, mentoring.boosts), [weights, mentoring]);
+  const allocation = comMentoria ? mentored : base;
   const total = weights.nota + weights.interesse + weights.tempo || 1;
 
   const byCoverage = (c: Coverage) => allocation.functions.filter((f) => f.coverage === c);
+  const delta = (c: Coverage) =>
+    comMentoria
+      ? byCoverage(c).length - base.functions.filter((f) => f.coverage === c).length
+      : 0;
   const titulares = people.filter((p) => allocation.byPerson[p.id].titular.length > 0);
   const presenca = people
     .map((p) => ({
@@ -64,21 +104,31 @@ export function AllocationBoard() {
           Cada habilidade avaliada de 1 a 5 é tratada como uma função. O índice combina a
           nota, o interesse declarado nas frentes que usam a função e o tempo disponível.
           Cada função recebe um titular e {RESERVAS} reservas; ninguém é titular de mais
-          de {TITULAR_CAP} funções.
+          de {TITULAR_CAP} funções. As abas Preferências, Clusters e Mentoria mostram o que
+          cada membro quer e evita, os perfis parecidos e quem pode formar quem.
         </p>
       </header>
 
       <div className="alloc-summary">
         <div data-tone="good">
-          <b>{byCoverage("coberta").length}</b>
-          <span>funções cobertas</span>
+          <b>
+            {byCoverage("coberta").length}
+            <Delta value={delta("coberta")} />
+          </b>
+          <span>funções cobertas{comMentoria ? ", com mentoria" : ""}</span>
         </div>
         <div data-tone="warn">
-          <b>{byCoverage("fragil").length}</b>
+          <b>
+            {byCoverage("fragil").length}
+            <Delta value={delta("fragil")} />
+          </b>
           <span>frágeis: menos de {MIN_FORTES} pessoas com nota 4 ou 5</span>
         </div>
         <div data-tone="bad">
-          <b>{byCoverage("lacuna").length}</b>
+          <b>
+            {byCoverage("lacuna").length}
+            <Delta value={delta("lacuna")} />
+          </b>
           <span>lacunas: ninguém com nota 3 ou mais</span>
         </div>
         <div>
@@ -133,30 +183,84 @@ export function AllocationBoard() {
         </div>
       </section>
 
+      <section className="panel weights mentor-panel" aria-labelledby="mentor-title">
+        <div className="panel-head">
+          <div>
+            <h2 id="mentor-title">Mentoria</h2>
+            <p>
+              Especialistas (nota 4 ou 5) acompanham membros medianos (nota 2 ou 3) que têm
+              tempo. Ligada, a nota de quem é acompanhado sobe e a alocação recalcula.
+            </p>
+          </div>
+          <label className="toggle">
+            <input
+              type="checkbox"
+              checked={comMentoria}
+              onChange={(e) => setComMentoria(e.target.checked)}
+            />
+            <span>Com mentoria</span>
+          </label>
+        </div>
+        <div className="weights-grid">
+          <label className="weight">
+            <span className="weight-top">
+              <b>Ganho na nota</b>
+              <em>+{formatNota(gain)}</em>
+            </span>
+            <input
+              type="range"
+              min={0}
+              max={MAX_GAIN}
+              step={0.5}
+              value={gain}
+              onChange={(e) => setGain(Number(e.target.value))}
+            />
+            <span className="weight-hint">
+              Pontos somados com duas ou mais faixas livres em comum; metade com uma. Nunca
+              passa a nota do especialista.
+            </span>
+          </label>
+          <div className="mentor-stats">
+            <b>{mentoring.pairs.length}</b>
+            <span>
+              duplas em {new Set(mentoring.pairs.map((p) => p.skill.id)).size} funções, com{" "}
+              {new Set(mentoring.pairs.map((p) => p.mentor.id)).size} especialistas (até{" "}
+              {MENTOR_CAP} aprendizes cada)
+            </span>
+          </div>
+          <div className="mentor-stats">
+            <b>
+              {mentored.functions.filter((f) => f.coverage === "coberta").length -
+                base.functions.filter((f) => f.coverage === "coberta").length}
+            </b>
+            <span>funções a mais ficam cobertas com a mentoria</span>
+          </div>
+        </div>
+      </section>
+
       <div className="view-switch" role="tablist" aria-label="Visão">
-        <button
-          type="button"
-          role="tab"
-          className="chip"
-          aria-selected={view === "funcao"}
-          data-on={view === "funcao"}
-          onClick={() => setView("funcao")}
-        >
-          Por função
-        </button>
-        <button
-          type="button"
-          role="tab"
-          className="chip"
-          aria-selected={view === "pessoa"}
-          data-on={view === "pessoa"}
-          onClick={() => setView("pessoa")}
-        >
-          Por pessoa
-        </button>
+        {VIEWS.map((v) => (
+          <button
+            key={v.id}
+            type="button"
+            role="tab"
+            className="chip"
+            aria-selected={view === v.id}
+            data-on={view === v.id}
+            onClick={() => setView(v.id)}
+          >
+            {v.label}
+          </button>
+        ))}
       </div>
 
-      {view === "funcao" ? (
+      {view === "preferencias" ? (
+        <PreferenceMatrix k={k} mentoring={comMentoria ? mentoring : null} />
+      ) : view === "clusters" ? (
+        <ClusterView k={k} onK={setK} />
+      ) : view === "mentoria" ? (
+        <MentoringView mentoring={mentoring} base={base} mentored={mentored} />
+      ) : view === "funcao" ? (
         <>
           <Gaps functions={allocation.functions} />
           {meta.skillGroups.map((g) => (
@@ -195,6 +299,28 @@ export function AllocationBoard() {
             nota 3 ou mais e não declarou que não pretende assumir frente agora.
           </p>
           <p>
+            Preferências e preterências cruzam a vontade (marcou uma frente que usa a
+            função) com a aptidão (nota). Preferida: quer e tem nota 4 ou 5. Quer
+            desenvolver: quer, com nota até 3. Latente: nota 4 ou 5 sem ter marcado a
+            frente. Preterida: não marcou e tem nota 1 ou 2. Na visão por frente, a nota é a
+            média das funções da frente.
+          </p>
+          <p>
+            Os clusters usam k-means sem sorteio. Cada membro vira um vetor com a afinidade
+            média (60% nota, 40% interesse) em cada grupo de funções e o tempo disponível;
+            cada função vira um vetor com a afinidade de cada membro. O primeiro centro é o
+            vetor mais forte e os seguintes, os mais distantes, então o resultado não muda
+            entre visitas.
+          </p>
+          <p>
+            Na mentoria, as funções mais escassas escolhem primeiro. Aprendiz é quem tem
+            nota 2 ou 3, tempo alto ou médio e não declarou que não pretende assumir frente;
+            quem quer a frente vem antes. O especialista, com nota 4 ou 5, precisa de ao
+            menos uma faixa livre em comum e é escolhido pelas faixas em comum, pela mesma
+            região e por ter se oferecido para ensinar. A nota efetiva soma o ganho (inteiro
+            com duas faixas em comum, metade com uma), sem passar a nota do especialista.
+          </p>
+          <p>
             As notas são autoavaliação. O índice é um ponto de partida para a conversa
             com cada membro, não uma decisão.
           </p>
@@ -211,7 +337,7 @@ function CandidateRow({ c, role }: { c: Candidate; role: string }) {
       <span className="cand-name">
         <Link href={`/membros/${c.person.id}`}>{c.person.name}</Link>
         <small>
-          {role} · nota {c.nota}
+          {role} · nota {c.mentorada ? `${c.notaBase} → ${formatNota(c.nota)} com mentoria` : c.nota}
           {c.interesse === 1 ? " · quer a frente" : ""}
         </small>
       </span>
@@ -233,7 +359,11 @@ function FunctionCard({ fn }: { fn: FunctionAllocation }) {
         </span>
       </header>
       <p className="fn-meta">
-        {fn.fortes} com nota 4 ou 5 · usada em{" "}
+        {fn.fortes} com nota 4 ou 5
+        {fn.fortesComMentoria > fn.fortes
+          ? ` (+${fn.fortesComMentoria - fn.fortes} com mentoria)`
+          : ""}{" "}
+        · usada em{" "}
         {fn.fronts.length
           ? fn.fronts.map((id) => frontShort(id, frontById(id)?.label ?? id)).join(", ")
           : "nenhuma frente"}
@@ -260,7 +390,7 @@ function FunctionCard({ fn }: { fn: FunctionAllocation }) {
           {fn.ranking.slice(0, 10).map((c) => (
             <li key={c.person.id}>
               <span>{c.person.name}</span>
-              <span>nota {c.nota}</span>
+              <span>nota {c.mentorada ? `${c.notaBase}→${formatNota(c.nota)}` : c.nota}</span>
               <span>{formatIndex(c.indice)}</span>
             </li>
           ))}
